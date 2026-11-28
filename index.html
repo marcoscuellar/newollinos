@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="inv">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ŌLLIN OS · Earn the conversation.</title>
 <meta name="description" content="ŌLLIN finds the client signals that matter, verifies them, and maps the people worth reaching. Built for staffing sales. Nothing sends without your yes.">
 <link rel="canonical" href="https://www.ollinos.com/">
@@ -22,73 +22,1355 @@
 <meta name="twitter:description" content="ŌLLIN finds the client signals that matter, verifies them, and maps the people worth reaching. Built for staffing sales. Nothing sends without your yes.">
 <meta name="twitter:image" content="https://www.ollinos.com/assets/og/home.jpg?v=7">
 <meta name="twitter:image:alt" content="ŌLLIN: Earn the conversation.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="/nav.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<script>
+  // Motion preference before paint (no flash). Storage can throw; the page works without it.
+  (function(){
+    var d=document.documentElement;
+    try{ if(localStorage.getItem('ollin-paused')==='1') d.classList.add('paused'); }catch(e){}
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('m'); d.classList.add('inv');
+  })();
+</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://www.ollinos.com/#org",
-   "name": "ŌLLIN",
-   "url": "https://www.ollinos.com/",
-   "email": "marcos@ollinos.com",
-   "parentOrganization": {
-    "@type": "Organization",
-    "name": "ELIPAN Group"
-   }
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://www.ollinos.com/#site",
-   "name": "ŌLLIN",
-   "url": "https://www.ollinos.com/",
-   "publisher": {
-    "@id": "https://www.ollinos.com/#org"
-   },
-   "inLanguage": "en"
-  },
-  {
-   "@type": "SoftwareApplication",
-   "name": "ŌLLIN OS",
-   "applicationCategory": "BusinessApplication",
-   "operatingSystem": "Web",
-   "publisher": {
-    "@id": "https://www.ollinos.com/#org"
-   },
-   "description": "Finds the signals and the people that matter, with every fact sourced and labelled."
-  },
-  {
-   "@type": "SoftwareApplication",
-   "name": "ŌLLIN GO",
-   "applicationCategory": "BusinessApplication",
-   "operatingSystem": "Web",
-   "publisher": {
-    "@id": "https://www.ollinos.com/#org"
-   },
-   "description": "Turns ŌLLIN OS intelligence into a campaign you approve. Nothing sends without your yes."
-  }
+  {"@type": "Organization", "@id": "https://www.ollinos.com/#org", "name": "ŌLLIN", "url": "https://www.ollinos.com/", "email": "marcos@ollinos.com", "parentOrganization": {"@type": "Organization", "name": "ELIPAN Group"}},
+  {"@type": "WebSite", "@id": "https://www.ollinos.com/#site", "name": "ŌLLIN", "url": "https://www.ollinos.com/", "publisher": {"@id": "https://www.ollinos.com/#org"}, "inLanguage": "en"},
+  {"@type": "SoftwareApplication", "name": "ŌLLIN OS", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "publisher": {"@id": "https://www.ollinos.com/#org"}, "description": "Finds the signals and the people that matter, with every fact sourced and labelled."},
+  {"@type": "SoftwareApplication", "name": "ŌLLIN GO", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "publisher": {"@id": "https://www.ollinos.com/#org"}, "description": "Turns ŌLLIN OS intelligence into a campaign you approve. Nothing sends without your yes."}
  ]
 }
 </script>
-<style>html.mi header.sn .sn-bar>*,html.mi .hero h1,html.mi .hero .eyebrow,html.mi .hero .hero-sub,html.mi .hero .hero-bottom,html.mi .fp-hero-text>*{opacity:0}html.mi .fp-hero-img img{clip-path:inset(0 0 0 100%)}.mi-lift{transition:box-shadow .3s ease}.mi-lift.is-lifted{box-shadow:0 6px 14px rgba(0,0,0,.05),0 28px 56px rgba(0,0,0,.13)}</style>
-<script>(function(d){if(!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("mi");setTimeout(function(){d.classList.remove("mi")},2500)})(document.documentElement)</script>
-</head>
-<body data-page="home">
-<template id="sn-logo-src"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="48 50 520 170"><rect x="56.00" y="96.00" width="36.00" height="76.00" rx="13.00" fill="#FFE14D"></rect><rect x="102.00" y="56.00" width="36.00" height="92.00" rx="13.00" fill="#FFE14D"></rect><rect x="152.00" y="76.00" width="32.00" height="32.00" rx="11.00" fill="#FFE14D"></rect><rect x="148.00" y="118.00" width="36.00" height="98.00" rx="13.00" fill="#FFE14D"></rect><path d="M239.96 139.64Q239.96 127.28 245.78 117.44Q251.6 107.60000000000001 261.5 102.08000000000001Q271.4 96.56 283.28 96.56Q295.15999999999997 96.56 305.05999999999995 102.08000000000001Q314.96 107.60000000000001 320.65999999999997 117.44Q326.36 127.28 326.36 139.64Q326.36 152.0 320.6 161.9Q314.84000000000003 171.8 305.0 177.32Q295.15999999999997 182.84 283.28 182.84Q271.4 182.84 261.5 177.32Q251.6 171.8 245.78 161.9Q239.96 152.0 239.96 139.64ZM305.48 139.64Q305.48 128.48000000000002 299.42 121.82000000000001Q293.36 115.16 283.28 115.16Q273.08 115.16 267.02 121.76Q260.96 128.36 260.96 139.64Q260.96 150.8 267.02 157.46Q273.08 164.12 283.28 164.12Q293.36 164.12 299.42 157.4Q305.48 150.68 305.48 139.64Z M355.87999999999994 166.16H382.75999999999993V182.0H335.35999999999996V97.76H355.87999999999994Z M410.7199999999999 166.16H437.5999999999999V182.0H390.19999999999993V97.76H410.7199999999999Z M465.5599999999999 97.76V182.0H445.0399999999999V97.76Z M553.3999999999999 182.0H532.8799999999999L498.5599999999999 130.04V182.0H478.0399999999999V97.76H498.5599999999999L532.8799999999999 149.96V97.76H553.3999999999999Z" fill="#000000"></path><rect x="276.25" y="75.56" width="60.48" height="12.60" rx="4.03" fill="#000000"></rect></svg></template><header class="sn"></header>
-<main>
-<section class="hero panel dark"><div class="hero-media scene" aria-hidden="true"><img src="/assets/hero-meeting2.jpg?v=2" alt=""></div><div class="hero-message"><h1>We find<br class="hb"> the signal.<br>You build the<br class="hb"> relationship<span class="yellow">.</span></h1><p class="hero-sub">ŌLLIN OS finds the business moment and the person behind it. ŌLLIN GO turns it into outreach you approve.</p><a class="cta-btn hero-cta" href="/#contact">Let’s talk</a></div><div class="hero-bottom"><span>ŌLLIN OS + ŌLLIN GO</span></div></section>
+<style>
+:root{
+  --bg:#FFFFFF; --card:#FFFFFF; --raised:#F5F5F5; --ink:#0A0A0A; --muted:#5E5E5E; --line:#E4E4E4;
+  --night:#0A0A0A; --night-2:#161616; --night-3:#222222; --on-night:#FFFFFF; --night-muted:#A8A8A8;
+  --signal:#FFE14D; --on-signal:#0A0A0A; --macron:#0A0A0A;
+  --shadow:0 1px 2px rgba(10,10,10,.05),0 14px 36px rgba(10,10,10,.08);
+  --shadow-lift:0 2px 4px rgba(10,10,10,.06),0 22px 48px rgba(10,10,10,.12);
+  --display:"Archivo",system-ui,sans-serif; --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:22px; --gap:14px; --pad:clamp(20px,2.8vw,40px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.paused, html:not(.m){scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(24px,2.5vw,34px)}
+h3{font-size:19px;font-weight:500;letter-spacing:-.01em;line-height:1.3}
+.label{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.night .label,.night-c .label{color:var(--night-muted)}
+.lede{font-size:clamp(15.5px,1.2vw,17px);line-height:1.6;color:var(--muted);max-width:56ch}
+.night .lede{color:var(--night-muted)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.night :focus-visible{outline-color:var(--signal)}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-<section class="signal-story" aria-label="From signal to relationships"><div class="story-block panel dark"><span class="eyebrow">EVIDENCE BEFORE OUTREACH</span><div class="work-stat" aria-hidden="true"><span>73</span><span class="work-percent">%</span></div><h2 class="work-stat-title"><span class="sr-only">73% </span>of B2B buyers avoid suppliers that send irrelevant outreach.</h2><p>Give them a reason to listen.</p><a class="stat-source" href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience" target="_blank" rel="noopener noreferrer">Source: Gartner · June 2025</a><span class="stat-method">632 B2B buyers · surveyed Aug–Sep 2024</span></div><div class="train-panel panel scene"><img src="/assets/team-walk.jpg" alt="Three colleagues talking as they walk down a city sidewalk"><div class="scene-copy train-copy"><p>The right moment.<br>The right person.<br>The right message.</p><span class="train-earn">Walk in with all three. Earn the conversation.</span></div><div class="train-signal-badge train-lockup"><svg role="img" aria-label="ŌLLIN" xmlns="http://www.w3.org/2000/svg" viewBox="54 54 132 164"><rect x="56" y="96" width="36" height="76" rx="13" fill="#FFE14D"/><rect x="102" y="56" width="36" height="92" rx="13" fill="#FFE14D"/><rect x="152" y="76" width="32" height="32" rx="11" fill="#FFE14D"/><rect x="148" y="118" width="36" height="98" rx="13" fill="#FFE14D"/></svg></div><span class="train-caption eyebrow">THE SIGNAL IS EVERYWHERE.</span></div></section>
-<section id="how" class="section"><div class="section-heading"><span class="eyebrow sec-rule"><span>01</span><span>FROM SIGNAL TO ACTION</span></span><h2>Walk in already knowing.</h2><p>For staffing salespeople who need a reason to reach out, and a clear next move. ŌLLIN OS finds it. ŌLLIN GO runs it.</p></div><div class="demo panel"><div class="demo-top"><span class="eyebrow">A WORKED EXAMPLE</span><span class="sample">Fictional company · sample data</span></div><div class="demo-grid"><div class="demo-intro"><span class="product">ŌLLIN OS</span><h3>A new hub.<br>A real opening.</h3><p>Find the business moment. Connect it to the person who matters. Build a campaign around the evidence.</p><div class="steps" role="tablist" aria-label="Signal to campaign demo"><button role="tab" aria-selected="true" data-step="0" aria-controls="demo-content"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="14" r="9"/><path d="m21 21 7 7"/><rect x="11" y="11" width="6" height="6" rx="2" fill="#FFE14D" stroke="none"/></svg> <span>Find the signal</span></button><button role="tab" aria-selected="false" data-step="1" aria-controls="demo-content"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="10" r="5"/><path d="M6 28v-3a10 10 0 0 1 20 0v3"/><rect x="24" y="4" width="5" height="5" rx="1.7" fill="#FFE14D" stroke="none"/></svg> <span>Find the person</span></button><button role="tab" aria-selected="false" data-step="2" aria-controls="demo-content"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="19" rx="5"/><path d="m5 10 11 8 11-8"/><rect x="23" y="3" width="6" height="6" rx="2" fill="#FFE14D" stroke="none"/></svg> <span>Build the campaign</span></button></div></div><div class="app-card dark" role="tabpanel" aria-live="polite" id="demo-content"><div class="app-top"><span>ŌLLIN OS / SIGNAL FOUND</span><img src="/assets/pulse.svg" alt=""></div><h4>Aldervane Freight</h4><p class="sub">Expansion signal · illustrative account</p><span class="audited"><i class="audited-dot" aria-hidden="true"></i>Verified · sample</span><div class="fact"><i class="signal-dot"></i><span>Opened a second regional hub in Q3</span><small>PRESS RELEASE</small></div><div class="fact"><i class="signal-dot"></i><span>Hiring 4 operations managers this month</span><small>JOB POSTS</small></div><p class="unverified"><i class="open-dot" aria-hidden="true"></i>Routing technology budget: unable to verify</p><p class="held">NEXT / IDENTIFY THE RELEVANT PERSON</p></div></div><div class="demo-foot"><span><i class="signal-dot"></i> ŌLLIN OS finds it.</span><span class="flow-arrow">→</span><span>ŌLLIN GO runs it.</span><span class="approval">You approve every send.</span></div></div></section>
-<section class="proof-grid"><div class="panel proof dark"><span class="eyebrow">WHERE THE DAY GOES</span><div class="evidence-stat" aria-hidden="true"><span>40</span><span class="stat-percent">%</span></div><p class="stat-description"><span class="sr-only">40% </span>of a seller’s time goes to actually selling. The rest goes to everything around it.</p><h2 class="stat-takeaway">Less work about work.<br>More real work.</h2><a href="https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/" class="stat-source" target="_blank" rel="noopener noreferrer">Source: Salesforce · State of Sales 2026</a><span class="stat-method">4,050 sales professionals · surveyed Aug–Sep 2025</span></div><div class="panel checks"><span class="eyebrow">FOUR QUESTIONS BEFORE YOU ACT</span><ol><li><span class="workflow-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="22" height="22" rx="5"/><path d="M11 4v6m10-6v6M5 15h22"/><rect x="11" y="20" width="5" height="5" rx="1.7" fill="#FFE14D" stroke="none"/></svg></span><div><h3>What happened?</h3><p>A specific business event, with a source.</p></div></li><li><span class="workflow-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="5"/><circle cx="16" cy="16" r="2" fill="#FFE14D" stroke="none"/></svg></span><div><h3>Why does it matter?</h3><p>Context that connects the event to your offer.</p></div></li><li><span class="workflow-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="10" r="5"/><path d="M6 28v-3a10 10 0 0 1 20 0v3"/><rect x="24" y="4" width="5" height="5" rx="1.7" fill="#FFE14D" stroke="none"/></svg></span><div><h3>Who should know?</h3><p>The relevant person, with gaps made visible.</p></div></li><li><span class="workflow-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="19" rx="5"/><path d="m5 10 11 8 11-8"/><rect x="23" y="3" width="6" height="6" rx="2" fill="#FFE14D" stroke="none"/></svg></span><div><h3>What comes next?</h3><p>A campaign draft for a person to review.</p></div></li></ol></div></section>
-<section id="platform" class="section"><div class="section-heading"><span class="eyebrow sec-rule"><span>02</span><span>ONE PLATFORM. TWO MOVES.</span></span><h2>Find it. Then do something about it.</h2><p>One connected workflow, from signal to send.</p></div><div class="product-grid"><article class="panel product-panel"><div class="product-title"><img src="/assets/pulse.svg" alt=""><span>ŌLLIN OS</span><span class="eyebrow">INTELLIGENCE</span></div><div class="capability-symbol"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="14" r="9"/><path d="m21 21 7 7"/><rect x="11" y="11" width="6" height="6" rx="2" fill="#FFE14D" stroke="none"/></svg></div><h3>Know who matters.</h3><p>Find business signals, put them in context, and identify the people connected to the opportunity.</p><ul><li>Relevant signals</li><li>Account and people context</li><li>Evidence you can inspect</li></ul><a href="/client-mapping" class="panel-link">See client mapping →</a><span class="panel-end">THE RIGHT REASON TO START.</span></article><article class="panel product-panel dark"><div class="product-title"><img src="/assets/pulse.svg" alt=""><span>ŌLLIN GO</span><span class="eyebrow">EXECUTION</span></div><div class="capability-symbol"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5h12a9 9 0 0 1 9 9v13M20 20l7 7 4-7"/><rect x="3" y="3" width="6" height="6" rx="2" fill="#FFE14D" stroke="none"/></svg></div><h3>Make the next move.</h3><p>Turn the intelligence into a campaign. Review the message and decide what happens next.</p><ul><li>Signal-led campaign drafts</li><li>Relevant, personal outreach</li><li>Human approval before sending</li></ul><a href="/campaigns" class="panel-link">See Campaigns →</a><span class="panel-end">A CLEAR WAY TO FOLLOW THROUGH.</span></article></div></section>
-<section id="trust" class="trust panel"><div><span class="sec-rule"><span>03</span><span>YOU MAKE THE CALL</span></span><h2>Intelligence should<br>earn your trust.</h2></div><div class="trust-details"><article><h3>Show the evidence.</h3><p>Keep the source close to the signal so you can judge what is worth acting on.</p></article><article><h3>Say what is unknown.</h3><p>“Unable to verify” is useful information. A gap should stay visible.</p></article><article><h3>Keep people in charge.</h3><p>Nothing sends without your yes. Your relationships. Your decision.</p></article><a href="/how-we-work" class="panel-link" style="margin:8px 0 0;display:inline-block">See how we work →</a></div></section>
-<section class="photo-row panel"><img src="/assets/cafe.jpg" alt="Colleagues in conversation at a sidewalk café"><div><span class="eyebrow">BUILT AROUND THE WORK</span><h2>Same hustle.<br>No wasted swings.</h2><p>Less time connecting scattered information. More context for the conversations that matter.</p></div></section>
-<section id="contact" class="contact panel dark"><div><span class="eyebrow">YOUR NEXT MOVE</span><h2>Let’s show you the signals it will find for you<span class="yellow">.</span></h2><p>Name one account you’re working now. We’ll show you what ŌLLIN finds, and what you’d send.</p></div><form id="contact-form"><label>Your name<input name="name" autocomplete="name" placeholder="Your name" required></label><label>Work email<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label><label>What would you like to explore?<select name="interest"><option>ŌLLIN OS + ŌLLIN GO</option><option>ŌLLIN OS — intelligence</option><option>ŌLLIN GO — campaigns</option></select></label><label><span>An account you’re working <span class="optional">(optional)</span></span><textarea name="challenge" rows="3" placeholder="Company name, or a few words about it…"></textarea></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><button type="submit" class="cta yellow-bg">Send</button><p class="reply-note">A person replies within one business day.</p><p class="form-note">Prefer email? <span class="sel">marcos@ollinos.com</span></p><p id="form-status" role="status"></p></form></section>
-</main><footer><a href="/" aria-label="ŌLLIN home"><svg style="display:block;width:115px;height:auto" role="img" aria-label="ŌLLIN" xmlns="http://www.w3.org/2000/svg" viewBox="48 50 520 170"><rect x="56.00" y="96.00" width="36.00" height="76.00" rx="13.00" fill="#FFE14D"></rect><rect x="102.00" y="56.00" width="36.00" height="92.00" rx="13.00" fill="#FFE14D"></rect><rect x="152.00" y="76.00" width="32.00" height="32.00" rx="11.00" fill="#FFE14D"></rect><rect x="148.00" y="118.00" width="36.00" height="98.00" rx="13.00" fill="#FFE14D"></rect><path d="M239.96 139.64Q239.96 127.28 245.78 117.44Q251.6 107.60000000000001 261.5 102.08000000000001Q271.4 96.56 283.28 96.56Q295.15999999999997 96.56 305.05999999999995 102.08000000000001Q314.96 107.60000000000001 320.65999999999997 117.44Q326.36 127.28 326.36 139.64Q326.36 152.0 320.6 161.9Q314.84000000000003 171.8 305.0 177.32Q295.15999999999997 182.84 283.28 182.84Q271.4 182.84 261.5 177.32Q251.6 171.8 245.78 161.9Q239.96 152.0 239.96 139.64ZM305.48 139.64Q305.48 128.48000000000002 299.42 121.82000000000001Q293.36 115.16 283.28 115.16Q273.08 115.16 267.02 121.76Q260.96 128.36 260.96 139.64Q260.96 150.8 267.02 157.46Q273.08 164.12 283.28 164.12Q293.36 164.12 299.42 157.4Q305.48 150.68 305.48 139.64Z M355.87999999999994 166.16H382.75999999999993V182.0H335.35999999999996V97.76H355.87999999999994Z M410.7199999999999 166.16H437.5999999999999V182.0H390.19999999999993V97.76H410.7199999999999Z M465.5599999999999 97.76V182.0H445.0399999999999V97.76Z M553.3999999999999 182.0H532.8799999999999L498.5599999999999 130.04V182.0H478.0399999999999V97.76H498.5599999999999L532.8799999999999 149.96V97.76H553.3999999999999Z" fill="#000000"></path><rect x="276.25" y="75.56" width="60.48" height="12.60" rx="4.03" fill="#000000"></rect></svg></a><span>Intelligence for real work.</span><nav class="foot-links" aria-label="Site pages"><a href="/">Home</a><a href="/client-mapping">Client mapping</a><a href="/campaigns">Campaigns</a><a href="/redeploy">Redeploy</a><a href="/how-we-work">How we work</a><a href="/#contact">Let’s talk</a></nav><span>© 2026 ŌLLIN · by ELIPAN Group</span></footer><script src="/nav.js"></script><script src="/app.js"></script><script src="/site-motion.js"></script><script type="module" src="/hero-scan.js"></script><script type="module" src="/motion-intro.js"></script>
+/* ---------- layout: panels inset from the edges, never full width ---------- */
+.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(12px,2.4vw,32px)}
+main{display:flex;flex-direction:column;gap:var(--gap);padding-bottom:var(--gap)}
+.row{display:grid;gap:var(--gap)}
+.r-2{grid-template-columns:1fr 1fr}
+.r-3{grid-template-columns:repeat(3,1fr)}
+.r-21{grid-template-columns:1.25fr .75fr}
+.r-12{grid-template-columns:.85fr 1.15fr}
+.r-hero{grid-template-columns:1.08fr .92fr}
+.panel{border-radius:var(--r);padding:var(--pad);background:var(--card);box-shadow:var(--shadow);position:relative;overflow:hidden;min-width:0}
+.night{background:var(--night);color:var(--on-night);box-shadow:none}
+.slim{padding-block:clamp(20px,2.4vw,30px)}
+.head{display:flex;flex-direction:column;gap:14px;max-width:760px}
+.head p{color:var(--muted)}
+.stack{display:flex;flex-direction:column;gap:18px}
+@media (max-width:960px){ .r-2,.r-3,.r-21,.r-12,.r-hero{grid-template-columns:1fr} :root{--r:24px} }
+
+/* ---------- logo ---------- */
+.logo{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+.logo svg{height:30px;width:auto}
+.night .logo{--macron:var(--signal)}
+.night .logo{color:var(--on-night)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 22px;border-radius:12px;font:600 15px/1 var(--body);text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s ease,box-shadow .2s ease,background .2s}
+.btn .arr{font-family:var(--display);transition:transform .25s ease}
+.btn:hover .arr{transform:translateX(3px)}
+.btn-signal{background:var(--signal);color:var(--on-signal);box-shadow:0 1px 0 rgba(10,10,10,.08),0 8px 20px rgba(10,10,10,.10)}
+.btn-signal:hover{transform:translateY(-1px);box-shadow:0 2px 0 rgba(10,10,10,.08),0 14px 28px rgba(10,10,10,.14)}
+.btn-solid{background:var(--ink);color:var(--bg)}
+.btn-quiet{background:var(--raised);color:var(--ink)}
+.btn-quiet:hover{background:var(--line)}
+.night .btn-quiet{background:var(--night-2);color:var(--on-night)}
+.night .btn-quiet:hover{background:var(--night-3)}
+.btn-sm{min-height:44px;padding:0 18px;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:50;padding:12px 0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
+.top .wrap{display:flex;align-items:center;gap:20px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{white-space:nowrap;padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--ink);background:var(--raised)}
+.top-cta{display:flex;gap:6px;align-items:center}
+.top-cta .signin{padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.top-cta .signin:hover{color:var(--ink);background:var(--raised)}
+.navcta{transition:opacity .35s ease,transform .35s cubic-bezier(.22,1,.36,1),visibility 0s linear 0s}
+.top.twin .navcta{opacity:0;transform:translateY(-8px) scale(.96);visibility:hidden;pointer-events:none;transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.menu{display:none;margin-left:auto}
+.menu summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;background:var(--raised);font-weight:600;font-size:15px;padding:0 16px}
+.menu summary::-webkit-details-marker{display:none}
+.menu[open] .sheet{display:flex}
+.sheet{display:none;position:absolute;right:clamp(12px,2.4vw,32px);left:clamp(12px,2.4vw,32px);top:68px;flex-direction:column;gap:2px;padding:10px;border-radius:20px;background:var(--card);box-shadow:var(--shadow-lift)}
+.sheet a{padding:14px 16px;border-radius:12px;text-decoration:none;font-weight:500}
+.sheet a:hover{background:var(--raised)}
+@media (max-width:1240px){ .nav{display:none} .menu{display:block;margin-left:8px} .top-cta{margin-left:auto} .top-cta .signin{display:none} }
+@media (max-width:420px){ .top-cta .navcta{padding:0 14px} }
+
+.tlink{color:inherit;font-weight:600;text-decoration:none;box-shadow:inset 0 -2px 0 var(--signal);text-transform:none;letter-spacing:0;font-family:var(--body);font-size:15px}
+.tlink:hover{box-shadow:inset 0 -1.2em 0 var(--signal);color:var(--on-signal)}
+/* ---------- motion: everything visible by default; JS adds .m, IO adds .in ---------- */
+.m .rv{opacity:0;transform:translateY(22px);transition:opacity .62s cubic-bezier(.22,1,.36,1),transform .62s cubic-bezier(.22,1,.36,1)}
+.m .rv.in{opacity:1;transform:none}
+.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+
+/* ---------- hero: the old site's editorial reveal, on white ---------- */
+.hero{padding-inline:clamp(16px,2vw,28px);min-height:min(68vh,620px);display:flex;align-items:center;justify-content:center;text-align:center;padding-block:clamp(56px,8vw,104px)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 70%);mask-image:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 70%)}
+.hero-in{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:0;width:100%}
+.hero .label{display:inline-flex;align-items:center;gap:12px}
+.hdot{width:7px;height:7px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 1.5px var(--ink),0 0 0 6px rgba(255,225,77,.3)}
+.hero h1{font-size:clamp(34px,5.2vw,72px);line-height:1;letter-spacing:-.045em;margin-top:28px}
+.hero h1 .ln{display:block;overflow:hidden;padding:.04em .2em .14em;margin:0 -.2em -.14em}
+.hero h1 .ln>span{display:block}
+@media (min-width:700px){ .hero h1 .ln{white-space:nowrap} }
+.hl{display:inline;padding:.02em .14em .04em;margin:0 -.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:.12em;background-image:linear-gradient(var(--signal),var(--signal));background-repeat:no-repeat;background-position:0 0;background-size:100% 100%;color:var(--on-signal)}
+.hero-rule{width:72px;height:4px;border-radius:2px;margin:34px auto 0;background:var(--ink)}
+.hero.night::before{background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px)}
+.hero.night::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.35))}
+.hero.night h1{color:var(--on-night)}
+.hero.night .hero-rule{background:var(--signal)}
+.hero.night .hdot{box-shadow:0 0 0 5px rgba(255,225,77,.18)}
+.hero.night .lede{color:var(--night-muted)}
+.hero.night .btn-signal{box-shadow:0 10px 30px -10px rgba(255,225,77,.5)}
+.m .hero.night .hl:not(.on){color:var(--on-night)}
+.hero .lede{margin:26px auto 0;text-align:center}
+.hero .actions{margin-top:32px;justify-content:center}
+.hero .hunder{margin-top:30px}
+.m .hero h1 .ln>span{transform:translateY(112%);animation:rise 1s cubic-bezier(.22,1,.36,1) forwards}
+.m .hero h1 .ln:nth-child(1)>span{animation-delay:.12s}.m .hero h1 .ln:nth-child(2)>span{animation-delay:.24s}.m .hero h1 .ln:nth-child(3)>span{animation-delay:.36s}.m .hero h1 .ln:nth-child(4)>span{animation-delay:.48s}
+@keyframes rise{to{transform:none}}
+.m .hl{background-size:0% 100%;color:var(--ink);transition:background-size .8s cubic-bezier(.22,1,.36,1),color .35s ease .3s}
+.m .hl.on{background-size:100% 100%;color:var(--on-signal)}
+.m .hero-rule{transform:scaleX(0);animation:ruleIn .7s cubic-bezier(.22,1,.36,1) 1.7s forwards}
+@keyframes ruleIn{to{transform:scaleX(1)}}
+.m .hero .hfade{opacity:0;animation:fade .7s cubic-bezier(.22,1,.36,1) forwards}
+.m .hero .hfade:nth-child(1){animation:fadeE .6s cubic-bezier(.22,1,.36,1) 0s forwards}
+@keyframes fadeE{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.m .hero .lede.hfade{animation-delay:1.65s}.m .hero .hunder.hfade{animation-delay:1.76s}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.photo{border-radius:calc(var(--r) - 10px);overflow:hidden;position:relative;background:var(--night-2)}
+.photo img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- one product, two halves ---------- */
+.half{display:flex;flex-direction:column;gap:16px;min-height:360px}
+.half .prod{display:flex;align-items:baseline;gap:10px;font:700 22px/1 var(--display);letter-spacing:-.01em}
+.half h2{font-size:clamp(28px,3vw,40px)}
+.night .dotp{color:var(--signal)}
+.field{position:relative;flex:1;min-height:150px;border-radius:18px;background:var(--night-2)}
+.field i{position:absolute;width:8px;height:8px;border-radius:50%;background:#5A5A5A;transition:opacity 1.2s ease,transform 1.4s cubic-bezier(.22,1,.36,1)}
+.field i.hot{width:16px;height:16px;border-radius:5px;background:var(--signal);z-index:2}
+.field i.hot::after{content:"";position:absolute;inset:-8px;border-radius:9px;border:2px solid var(--signal);opacity:0}
+.m .field.in i:not(.hot){opacity:.18;transform:scale(.6)}
+.m .field.in i.hot::after{animation:ping 2.4s ease-out 1s infinite}
+@keyframes ping{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.2)}}
+.field .fl{position:absolute;left:16px;bottom:14px;font:500 11px/1.4 var(--mono);letter-spacing:.18em;color:var(--night-muted)}
+.field .fr{position:absolute;right:16px;top:14px;font:500 11px/1 var(--mono);letter-spacing:.18em;color:var(--signal);opacity:0;transition:opacity .6s 1.2s}
+.field.in .fr, html:not(.m) .field .fr{opacity:1}
+.queue{flex:1;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.qi{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:16px;background:var(--raised)}
+.qi .av{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 15px/1 var(--display)}
+.qi b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.qi span{font-size:13px;color:var(--muted)}
+.ready{font:500 11px/1 var(--mono);letter-spacing:.16em;display:inline-flex;align-items:center;gap:7px;color:var(--ink)}
+.ready::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 1.5px var(--ink)}
+.m .queue.in .qi{animation:slide .7s cubic-bezier(.22,1,.36,1) both}
+.m .queue.in .qi:nth-child(2){animation-delay:.12s}.m .queue.in .qi:nth-child(3){animation-delay:.24s}
+.m .queue:not(.in) .qi{opacity:0}
+@keyframes slide{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.bridge{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.bridge .head{max-width:none}
+.bridge > p{font:700 clamp(17px,1.6vw,21px)/1.3 var(--display);letter-spacing:-.02em;max-width:30ch}
+.bridge > p span{color:var(--muted)}
+
+
+/* OS -> GO: the signal travels across */
+.linkrow{position:relative}
+.link-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:visible}
+.link-svg path{fill:none;stroke:#8A8A8A;stroke-width:1.5;stroke-dasharray:3 7;stroke-linecap:round;opacity:0;transition:opacity .6s ease}
+.linkrow.live .link-svg path{opacity:.9}
+.m .linkrow.live .link-svg path{animation:march 1.2s linear infinite}
+@keyframes march{to{stroke-dashoffset:-20}}
+.courier{position:absolute;left:0;top:0;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:6px;background:var(--signal);box-shadow:0 0 0 2px var(--ink),0 6px 18px rgba(255,225,77,.55);z-index:4;pointer-events:none;opacity:0}
+.field{cursor:pointer;transition:box-shadow .25s ease}
+.field:hover,.field:focus-visible{box-shadow:inset 0 0 0 1.5px #3A3A3A}
+.field:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.field .ftap{position:absolute;right:16px;bottom:14px;font:500 11px/1 var(--mono);letter-spacing:.18em;color:var(--night-muted);transition:color .2s}
+.field:hover .ftap{color:var(--signal)}
+.field i.hot.launch{animation:launch .5s cubic-bezier(.2,.9,.2,1.3)}
+@keyframes launch{0%{transform:scale(1)}40%{transform:scale(1.5)}100%{transform:scale(1)}}
+.qi.arrive,.m .queue.in .qi.arrive{animation:arrive .7s cubic-bezier(.2,.9,.2,1.2) both}
+.qi.arrive .ready{animation:readyPop .5s .35s cubic-bezier(.2,.9,.2,1.3) both}
+.qi.arrive{box-shadow:0 0 0 2px var(--signal)}
+.qi{transition:box-shadow .8s ease}
+@keyframes arrive{0%{opacity:0;transform:translateX(-28px) scale(.96)}100%{opacity:1;transform:none}}
+@keyframes readyPop{0%{transform:scale(.6);opacity:0}100%{transform:none;opacity:1}}
+@media (max-width:960px){ .link-svg,.courier,.ghost{display:none} }
+/* the moment: haystack collapses, signal launches, GO takes the hit */
+.ghost{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:5px;background:var(--signal);z-index:3;pointer-events:none;opacity:0}
+.courier{width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:8px;box-shadow:0 0 0 2px var(--ink),0 0 0 8px rgba(255,225,77,.25),0 10px 30px rgba(255,225,77,.7)}
+.shock{position:absolute;left:0;top:0;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:20px;border:3px solid var(--signal);z-index:3;pointer-events:none;opacity:0}
+.shock.go{animation:shock .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes shock{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(4.2)}}
+.field i.hot.charge{transform:scale(1.9);box-shadow:0 0 0 6px rgba(255,225,77,.25),0 0 36px 8px rgba(255,225,77,.55);transition:transform .7s cubic-bezier(.6,0,.4,1),box-shadow .7s ease}
+.half.hit{animation:hit .5s cubic-bezier(.2,.9,.2,1.2)}
+@keyframes hit{0%{transform:translateY(0)}30%{transform:translateY(6px) scale(.995)}100%{transform:none}}
+.qd{display:block;font:500 10.5px/1.4 var(--mono);letter-spacing:.1em;font-style:normal;color:var(--ink);max-height:0;overflow:hidden;opacity:0;transition:max-height .45s cubic-bezier(.22,1,.36,1),opacity .3s ease,margin .45s}
+.qi.open .qd{max-height:40px;opacity:1;margin-top:6px}
+.qd::after{content:"";display:inline-block;width:7px;height:11px;margin-left:2px;background:var(--ink);vertical-align:-1px;animation:blink 1s steps(1) infinite}
+.qd.done::after{display:none}
+@keyframes blink{50%{opacity:0}}
+.qi.open{background:#FFFFFF;box-shadow:0 0 0 2px var(--signal),0 14px 34px rgba(10,10,10,.14);transform:scale(1.02)}
+.qi{transition:box-shadow .8s ease,background .4s ease,transform .5s cubic-bezier(.22,1,.36,1)}
+
+@media (max-width:520px){ .field .fl{display:none} }
+
+
+/* ---------- live run: one account, start to finish, in a terminal ---------- */
+.run{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,4vw,56px);align-items:center}
+.term{border-radius:20px;overflow:hidden;background:#0A0A0A;color:#FFFFFF;box-shadow:0 0 0 1px #262626,0 30px 70px rgba(0,0,0,.6);font:500 13.5px/1.55 var(--mono)}
+.term-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#141414;border-bottom:1px solid #262626}
+.term-bar i{width:10px;height:10px;border-radius:50%;background:#2E2E2E}
+.term-bar span{margin-left:8px;font-size:12px;letter-spacing:.08em;color:#A8A8A8}
+.term-clock{margin-left:auto;font-size:12px;color:var(--signal);font-variant-numeric:tabular-nums;font-style:normal}
+.term-body{padding:18px 20px 14px;min-height:400px;display:flex;flex-direction:column;gap:2px}
+.term-cmd{color:#FFFFFF;margin-bottom:10px;min-height:1.55em}
+.term-cmd .pr{color:var(--signal);margin-right:8px}
+.term-cur{display:inline-block;width:8px;height:15px;margin-left:2px;vertical-align:-3px;background:#FFFFFF;animation:blink 1s steps(1) infinite}
+.rl{display:grid;grid-template-columns:140px 18px 1fr;gap:10px;align-items:baseline;padding:5px 0;opacity:0;transform:translateX(-8px);transition:opacity .35s,transform .35s}
+.rl.show{opacity:1;transform:none}
+.rl b{font-weight:500;color:#FFFFFF}
+.rl .st{position:relative;width:14px;height:14px;align-self:center}
+.rl .sp{position:absolute;inset:1px;border-radius:50%;border:2px solid rgba(255,255,255,.18);border-top-color:#FFFFFF;animation:spin .7s linear infinite}
+.rl .st em{position:absolute;inset:0;font-style:normal;color:var(--signal);font-weight:700;opacity:0;line-height:14px}
+.rl.ok .sp{display:none} .rl.ok .st em{opacity:1}
+.rl .out{color:#A8A8A8;opacity:0;transition:opacity .4s}
+.rl.ok .out{opacity:1}
+.rl .out mark{background:transparent;color:#FFFFFF}
+.rl .out .no{color:#FFFFFF;border-bottom:1px solid #5A5A5A}
+.rl.handoff{margin-top:6px;padding-top:10px;border-top:1px dashed #333333}
+.rl.handoff b{color:var(--signal)}
+.term-done{margin-top:12px;padding-top:12px;border-top:1px dashed #333333;display:flex;flex-wrap:wrap;gap:6px 18px;opacity:0;transition:opacity .5s}
+.term-done.show{opacity:1}
+.term-done b{color:var(--signal);font-weight:500}
+.term-done span{color:#A8A8A8}
+.term-foot{display:flex;align-items:center;gap:18px;padding:14px 20px;background:#141414;border-top:1px solid #262626}
+.term-prog{flex:1;height:3px;border-radius:3px;background:#262626;overflow:hidden}
+.term-prog i{display:block;height:100%;width:0;background:var(--signal);transition:width .4s}
+.term-replay{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 16px;border-radius:12px;background:#222222;color:#FFFFFF;font:600 13px/44px var(--body)}
+.term-replay:hover{background:#2E2E2E}
+.term-replay:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.run .lede b{color:var(--ink);font-weight:600}
+@media (max-width:1000px){ .run{grid-template-columns:1fr} }
+@media (max-width:560px){ .rl{grid-template-columns:18px 1fr;row-gap:2px} .rl b{grid-column:2} .rl .st{grid-row:1} .rl .out{grid-column:2} .term-body{padding:16px 14px 12px;min-height:0} .term{font-size:12.5px} }
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- four checks ---------- */
+.checks{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);margin-top:28px;position:relative}
+.rail{position:absolute;left:24px;right:24px;top:23px;height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.rail::after{content:"";position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(var(--p,1));transition:transform 1.3s cubic-bezier(.22,1,.36,1)}
+.m .checks:not(.in) .rail::after{--p:0}
+.step{position:relative;display:flex;flex-direction:column;gap:12px;padding-right:8px}
+.step .n{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:var(--raised);font:500 14px/1 var(--mono);position:relative;z-index:1;transition:background .4s,color .4s}
+.step.on .n, html:not(.m) .step .n{background:var(--signal);color:var(--on-signal)}
+.step h3{font-size:17px;font-weight:700;font-family:var(--display)}
+.step p{color:var(--muted);font-size:15px}
+.unknown{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.unknown span{display:inline-flex;align-items:center;gap:10px}
+.vd{width:10px;height:10px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 1.5px var(--ink);flex:none}
+.ud{width:10px;height:10px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--muted);flex:none}
+@media (max-width:860px){ .checks{grid-template-columns:1fr 1fr;row-gap:32px} .rail{display:none} }
+@media (max-width:480px){ .checks{grid-template-columns:1fr} }
+
+
+
+.tryrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:28px}
+.tryrow .label{margin-right:6px}
+.chip{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 16px;border-radius:999px;background:var(--raised);font:500 14px/44px var(--body);color:var(--ink);transition:background .2s,color .2s,transform .2s}
+.chip:hover{transform:translateY(-1px)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.chip:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.step.fail .n{background:var(--ink);color:var(--bg)}
+.step.off .n,.step.off h3,.step.off p{opacity:.38}
+.step .n{transition:background .4s,color .4s,transform .35s cubic-bezier(.2,.9,.2,1.3)}
+.step.on .n{transform:scale(1.06)}
+.verdict{display:flex;align-items:center;gap:12px;margin-top:28px;font-weight:600;min-height:28px;transition:opacity .3s}
+.verdict.wait{opacity:.35}
+.verdict.drop .vd{background:transparent;box-shadow:inset 0 0 0 1.5px var(--muted)}
+
+/* ---------- the difference ---------- */
+.vs{display:flex;flex-direction:column;gap:22px}
+.vs ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.vs li{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start;font-size:16px}
+.vs li .ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;margin-top:1px}
+.vs li .ic svg{width:14px;height:14px}
+.vs.them li{color:var(--muted)} .vs.them li .ic{background:var(--raised)} .vs.them li .ic svg{stroke:var(--muted)}
+.vs.us li .ic{background:var(--signal)} .vs.us li .ic svg{stroke:var(--on-signal)}
+.pile,.pick{position:relative;height:112px;border-radius:16px;overflow:hidden;margin-bottom:8px}
+.pile{background:var(--raised)}
+.pile-rows{display:flex;flex-direction:column;gap:7px;padding:14px 16px}
+.pile-rows i{display:block;height:8px;border-radius:4px;background:var(--line);flex:none}
+.m .pile-rows{animation:pileScroll 9s linear infinite}
+@keyframes pileScroll{to{transform:translateY(-50%)}}
+.pile::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(transparent,var(--raised));pointer-events:none}
+.pile-cap{position:absolute;left:16px;bottom:12px;z-index:1;font:500 10.5px/1 var(--mono);letter-spacing:.16em;color:var(--muted)}
+.pick{background:var(--night-2);display:flex;align-items:center;padding:0 16px}
+.pick .pile-cap{color:var(--night-muted)}
+.pick-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;width:100%;background:var(--night);border-radius:12px;padding:12px 14px;margin-top:-18px;box-shadow:0 0 0 2px var(--signal)}
+.pick-row b{font-size:14px;font-weight:600}
+.pick-s{font-size:13px;color:var(--night-muted)}
+.pick-v{margin-left:auto;font:500 10.5px/1 var(--mono);letter-spacing:.16em;background:var(--signal);color:var(--on-signal);padding:6px 8px;border-radius:6px}
+.m .vs.us.in .pick-row,.m .rv.in .pick-row{animation:pickIn .7s .3s cubic-bezier(.2,.9,.2,1.2) both}
+@keyframes pickIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+.stackbars{display:flex;flex-direction:column;gap:6px;margin-bottom:6px}
+.stackbars i{display:block;height:10px;border-radius:5px;background:var(--raised)}
+.onebar{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.onebar i{display:block;height:10px;flex:1;border-radius:5px;background:var(--night-2);position:relative;overflow:hidden}
+.onebar i::after{content:"";position:absolute;inset:0 auto 0 0;width:22%;background:var(--signal);border-radius:5px}
+.onebar span{font:500 11px/1 var(--mono);letter-spacing:.16em;color:var(--signal)}
+.vs h3{font-family:var(--display);font-weight:700;font-size:21px}
+
+/* ---------- client mapping ---------- */
+.mush{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,4vw,56px);align-items:center}
+.numlist{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+.numlist li{display:grid;grid-template-columns:40px 1fr;gap:14px}
+.numlist .chip{width:40px;height:40px;border-radius:12px;background:var(--signal);color:var(--on-signal);display:grid;place-items:center;font:500 13px/1 var(--mono)}
+.numlist b{display:block;font-weight:600}
+.numlist p{color:var(--night-muted);font-size:15px}
+.tree{position:relative;aspect-ratio:600/470;width:100%}
+.tree svg.links{position:absolute;inset:0;width:100%;height:100%}
+.tree svg.links path{fill:none;stroke:#5A5A5A;stroke-width:2;stroke-linecap:round}
+.tree svg.links path.inf{stroke-dasharray:5 7}
+.m .tree svg.links path{stroke-dashoffset:var(--len);stroke-dasharray:var(--len);transition:stroke-dashoffset .8s ease}
+.m .tree svg.links path.inf{stroke-dasharray:5 7;stroke-dashoffset:0;opacity:0;transition:opacity .6s ease}
+.m .tree.in svg.links path{stroke-dashoffset:0}
+.m .tree.in svg.links path.inf{opacity:1}
+.pn{position:absolute;transform:translate(-50%,-50%);width:min(200px,30%);background:var(--night-2);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.pn b{font-size:14px;font-weight:600;line-height:1.3}
+.pn small{font-size:12.5px;color:var(--night-muted);line-height:1.35}
+.pn .tg{font:500 10.5px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--night-muted);margin-top:4px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pn .tg .v{color:var(--signal)}
+.pn.seed{box-shadow:0 0 0 2px var(--signal)}
+.pn.seed .ff{position:absolute;top:-11px;left:12px;background:var(--signal);color:var(--on-signal);font:500 10px/1 var(--mono);letter-spacing:.14em;padding:5px 8px;border-radius:6px}
+.pn.inferred{background:transparent;box-shadow:inset 0 0 0 1.5px #5A5A5A}
+.m .tree .pn{opacity:0;transform:translate(-50%,-38%) scale(.96);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
+.m .tree.in .pn{opacity:1;transform:translate(-50%,-50%)}
+.m .tree.in .pn.seed{transition-delay:0s}
+.m .tree.in .pn:nth-of-type(1){transition-delay:.45s}.m .tree.in .pn:nth-of-type(3){transition-delay:.6s}.m .tree.in .pn:nth-of-type(4){transition-delay:.75s}.m .tree.in .pn:nth-of-type(5){transition-delay:.9s}
+.legend{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;font:500 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--night-muted)}
+.legend span{display:inline-flex;align-items:center;gap:10px}
+.legend i{width:26px;height:0;border-top:2px solid #8A8A8A}
+.legend i.d{border-top-style:dashed}
+@media (max-width:960px){ .mush{grid-template-columns:1fr} }
+@media (max-width:640px){
+  .tree{aspect-ratio:auto;display:flex;flex-direction:column;gap:10px}
+  .tree svg.links{display:none}
+  .pn,.m .tree .pn,.m .tree.in .pn{position:relative;transform:none;left:auto!important;top:auto!important;width:auto}
+  .pn.l1{margin-left:0}.pn.l2{margin-left:22px}.pn.l3{margin-left:44px}
+  .pn.seed{margin-top:8px}
+}
+
+
+button.pn{font:inherit;color:inherit;border:0;text-align:left;cursor:pointer;transition:background .2s,box-shadow .2s,opacity .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
+button.pn:hover{background:var(--night-3)}
+button.pn[aria-pressed="true"]{background:var(--night-3);box-shadow:0 0 0 2px var(--signal)}
+button.pn:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.whyline{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-top:16px;min-height:52px;padding:14px 16px;border-radius:14px;background:var(--night-2);font-size:15px}
+.whyline #whyText{color:var(--on-night)}
+
+/* ---------- GO workspace ---------- */
+.go{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,4vw,56px);align-items:start}
+.elist{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+.elist li{display:grid;grid-template-columns:26px 1fr;gap:12px;font-size:16px}
+.elist .ic{width:26px;height:26px;border-radius:8px;background:var(--signal);display:grid;place-items:center;margin-top:1px}
+.elist .ic svg{width:14px;height:14px;stroke:var(--on-signal)}
+.elist b{font-weight:600}
+.elist span.t{color:var(--muted)}
+.app{background:var(--night);border-radius:24px;padding:16px;display:grid;grid-template-columns:200px 1fr;gap:14px;color:var(--on-night)}
+.app .ql{display:flex;flex-direction:column;gap:8px}
+.app .ql .label{padding:6px 6px 4px}
+.un{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:14px;background:transparent;min-height:44px;transition:background .25s}
+.un:hover{background:var(--night-2)}
+.un[aria-pressed="true"]{background:var(--night-3)}
+.un:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.un b{font-size:14px;font-weight:600}
+.un small{font-size:12.5px;color:var(--night-muted);line-height:1.35}
+.un .ready{color:var(--signal);margin-top:6px;font-size:10.5px}
+.un .ready::before{box-shadow:none}
+.ccard{background:#FFFFFF;color:#0A0A0A;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0;transition:opacity .25s ease}
+.ccard.swap{opacity:0}
+.ccard .hd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ccard .who{display:flex;gap:12px;align-items:center;min-width:0}
+.ccard .av{width:44px;height:44px;flex:none;border-radius:13px;background:#0A0A0A;color:#fff;display:grid;place-items:center;font:700 16px/1 var(--display)}
+.ccard h3{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.2}
+.ccard .role{font-size:13.5px;color:#5E5E5E}
+.ccard .meta{font:500 10.5px/1.5 var(--mono);letter-spacing:.1em;color:#5E5E5E;word-break:break-word}
+.verified{flex:none;display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 10px;border-radius:7px;background:var(--signal);color:var(--on-signal);font:500 11px/1 var(--mono);letter-spacing:.16em}
+.blk{background:#F5F5F5;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.blk .bt{font:500 10.5px/1 var(--mono);letter-spacing:.16em;color:#5E5E5E}
+.fact{display:grid;grid-template-columns:62px 1fr;gap:10px;font-size:14px;line-height:1.45;align-items:baseline}
+.fact .k{font:500 10.5px/1.4 var(--mono);letter-spacing:.14em;color:#5E5E5E}
+.fact .eng{display:block;font:500 10px/1.4 var(--mono);letter-spacing:.12em;color:#5E5E5E;margin-top:2px}
+.fact .dim{color:#5E5E5E;font-style:normal}
+.draft{font-size:14px;line-height:1.55;background:#F5F5F5;border-radius:12px;padding:12px 14px}
+.cfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid #E4E4E4}
+.cfoot .aud{font:500 10.5px/1.4 var(--mono);letter-spacing:.12em;color:#5E5E5E}
+.cfoot .aud b{color:#0A0A0A;font-weight:500}
+.gr{display:inline-flex;align-items:center;gap:8px;font:500 10.5px/1 var(--mono);letter-spacing:.14em}
+.letsgo{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;background:#0A0A0A;color:#FFFFFF;font:600 15px/1 var(--body)}
+.note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:12px;font:500 11px/1.4 var(--mono);letter-spacing:.14em;color:var(--muted)}
+.rot{height:3px;border-radius:3px;background:var(--night-2);overflow:hidden;margin:4px 6px 0}
+.rot i{display:block;height:100%;width:100%;background:var(--signal);transform-origin:left;transform:scaleX(0)}
+.rot i.run{animation:fill 7s linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+@media (max-width:1100px){ .go{grid-template-columns:1fr} }
+@media (max-width:640px){ .ccard .hd{flex-direction:column-reverse;align-items:flex-start} .ccard{padding:16px} .panel.stat,.panel.rule,.panel.half{min-height:0} .cap{display:none} .app{grid-template-columns:1fr} .app .ql{flex-direction:row;overflow-x:auto;padding-bottom:4px} .app .ql .label,.rot{display:none} .un{min-width:170px} .fact{grid-template-columns:1fr;gap:2px} }
+
+/* ---------- you decide ---------- */
+.decide .photo{height:100%;min-height:260px;border-radius:var(--r)}
+.decide-copy{display:flex;flex-direction:column;justify-content:center;gap:20px}
+.decide-copy h2 span{color:var(--muted)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+.flow{gap:8px}.flow span{font:500 10.5px/1 var(--mono);letter-spacing:.12em;padding:9px 10px;border-radius:9px;background:var(--raised)}
+.flow span.you{background:var(--ink);color:var(--bg)}
+.flow em{font-style:normal;color:var(--muted)}
+
+/* ---------- proof ---------- */
+.banner{border-radius:var(--r);padding:clamp(22px,3vw,34px) var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;box-shadow:inset 0 0 0 1px var(--line)}
+.banner::before{content:"";position:absolute;left:var(--pad);right:var(--pad);top:0;height:3px;background:var(--signal);border-radius:0 0 3px 3px}
+.banner p{font:700 clamp(22px,2.6vw,34px)/1.1 var(--display);letter-spacing:-.03em}
+.banner .label{color:var(--muted)}
+.stat{display:flex;flex-direction:column;gap:12px;min-height:220px}
+.stat .num{font:500 clamp(32px,2.8vw,42px)/1 var(--mono);letter-spacing:-.04em;white-space:nowrap}
+.stat .num small{font-size:.45em;letter-spacing:0;margin-left:4px}
+.stat p{font-size:16px}
+.stat .src{margin-top:auto;font:500 11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.stat .src:hover{color:var(--ink)}
+.stat.night .src:hover{color:var(--on-night)}
+.night .stat .src,.stat.night .src{color:var(--night-muted)}
+.meter{height:14px;border-radius:7px;background:var(--raised);overflow:hidden;display:flex}
+.night .meter{background:var(--night-2)}
+.meter i{display:block;height:100%;background:var(--ink);border-radius:7px;transform-origin:left;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.night .meter i{background:var(--on-night)}
+.meter i.s2{background:#8A8A8A;margin-left:3px}
+.m .stat:not(.in) .meter i{transform:scaleX(0)}
+.meter-key{display:flex;gap:16px;font:500 11px/1 var(--mono);letter-spacing:.14em;color:var(--night-muted);flex-wrap:wrap}
+.meter-key span{display:inline-flex;align-items:center;gap:8px}
+.meter-key i{width:10px;height:10px;border-radius:3px;background:var(--on-night)}
+.meter-key i.s2{background:#8A8A8A}
+.range{position:relative;height:14px;border-radius:7px;background:var(--raised)}
+.range i{position:absolute;top:0;bottom:0;left:0;width:20%;border-radius:7px;background:#B5B5B5}
+.range b{position:absolute;top:0;bottom:0;left:70%;width:20%;border-radius:7px;background:var(--ink);transition:transform 1.2s cubic-bezier(.22,1,.36,1);transform-origin:left}
+.m .stat:not(.in) .range b{transform:scaleX(0)}
+.range-key{display:flex;justify-content:space-between;font:500 11px/1.3 var(--mono);letter-spacing:.12em;color:var(--muted);gap:12px}
+.quote{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,36px);align-items:start}
+.quote .qb{width:40px;height:40px;border-radius:12px;background:var(--signal);margin-top:10px}
+.quote blockquote{margin:0;font:500 clamp(18px,1.8vw,23px)/1.4 var(--display);letter-spacing:-.015em;max-width:38ch}
+.quote figcaption{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;font-weight:600}
+
+
+
+/* ---------- redeploy ---------- */
+.rd2{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,4vw,56px);align-items:center}
+.runway{background:var(--night-2);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.runway .who{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.runway .who b{font:700 18px/1.25 var(--display)}
+.runway .who small{display:block;font-size:13.5px;color:var(--night-muted);margin-top:2px}
+.anon{font:500 10.5px/1 var(--mono);letter-spacing:.14em;color:var(--night-muted);background:var(--night-3);padding:7px 9px;border-radius:7px;white-space:nowrap}
+.track{position:relative;height:12px;border-radius:6px;background:var(--night-3);overflow:hidden}
+.track i{position:absolute;inset:0 auto 0 0;width:62%;background:var(--on-night);border-radius:6px;transform-origin:left;transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+.m .runway:not(.in) .track i{transform:scaleX(0)}
+.track-key{display:flex;justify-content:space-between;font:500 11px/1.3 var(--mono);letter-spacing:.14em;color:var(--night-muted);gap:10px}
+.track-key b{color:var(--signal);font-weight:500}
+.seats{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.seat{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;background:var(--night);border-radius:14px;padding:12px 14px}
+.seat b{font-size:14.5px;font-weight:600}
+.seat small{grid-column:1/2;font-size:12.5px;color:var(--night-muted)}
+.seat .st{grid-row:1/3;grid-column:2;font:500 10.5px/1 var(--mono);letter-spacing:.14em;display:inline-flex;align-items:center;gap:7px}
+.seat .st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--signal)}
+.seat.held .st{color:var(--night-muted)} .seat.held .st::before{background:transparent;box-shadow:inset 0 0 0 1.5px var(--night-muted)}
+.seat.held b{color:var(--night-muted)}
+.m .runway .seat{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
+.m .runway.in .seat{opacity:1;transform:none}
+.m .runway.in .seat:nth-child(1){transition-delay:.9s}.m .runway.in .seat:nth-child(2){transition-delay:1.1s}.m .runway.in .seat:nth-child(3){transition-delay:1.3s}
+.revsteps{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.revsteps li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;font-size:15px}
+.revsteps .chip{width:34px;height:34px;border-radius:10px;background:var(--signal);color:var(--on-signal);display:grid;place-items:center;font:500 12px/1 var(--mono)}
+.revsteps b{display:block;font-weight:600}
+.revsteps span{color:var(--night-muted);font-size:14px}
+@media (max-width:1000px){ .rd2{grid-template-columns:1fr} }
+@media (max-width:520px){ .revsteps{grid-template-columns:1fr} }
+
+/* ---------- rules ---------- */
+.rule{display:flex;flex-direction:column;gap:12px;min-height:0}
+.rule .ri{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--raised)}
+.night .rule .ri,.rule.night .ri{background:var(--night-2)}
+.rule .ri svg{width:24px;height:24px;stroke:currentColor}
+.rule h3{font-family:var(--display);font-size:21px;font-weight:700;letter-spacing:-.02em}
+.rule p{color:var(--muted);font-size:16px}
+.rule.night p{color:var(--night-muted)}
+.statement p{font:700 clamp(22px,2.6vw,34px)/1.15 var(--display);letter-spacing:-.03em}
+.statement p span{color:var(--muted)}
+
+/* ---------- contact ---------- */
+.cta-photo{display:flex;flex-direction:column;gap:22px}
+.cta-photo .photo{aspect-ratio:16/10}
+.form{display:flex;flex-direction:column;gap:18px;justify-content:center;height:100%}
+.form label{font-weight:600;font-size:15px}
+.field-row{display:flex;gap:10px;flex-wrap:wrap}
+.input{flex:1 1 260px;min-height:56px;border-radius:14px;border:0;background:var(--raised);padding:0 18px;font:400 17px var(--body);color:var(--ink);box-shadow:inset 0 0 0 1.5px transparent}
+.input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.input[aria-invalid="true"]{box-shadow:inset 0 0 0 2px #C62828}
+.form .btn{min-height:56px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fine{font:500 11px/1.6 var(--mono);letter-spacing:.14em;color:var(--muted)}
+.msg{font-size:16px;min-height:1.6em}
+.msg.ok{font-weight:600}
+.msg.err{color:#C62828}
+.inv .msg.err{color:#FF8A80}
+
+
+/* signup pill · same celebrate as the current site */
+.cs-pill{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 20px;border-radius:999px;background:var(--raised);box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s ease}
+.cs-pill:focus-within{box-shadow:inset 0 0 0 2px var(--ink),0 0 0 5px rgba(255,225,77,.35)}
+.cs-pill input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--ink);font:500 17px var(--body);padding:12px 0}
+.cs-pill input::placeholder{color:var(--muted)}
+.cs-pill input:read-only{color:var(--muted)}
+.cs-pill.bad{box-shadow:inset 0 0 0 2px #C62828}
+.cs-go{flex:none;border-radius:999px;transition:background .3s ease,color .3s ease,transform .2s ease}
+.cs-go .cs-ic{display:none;width:16px;height:16px;align-items:center;justify-content:center}
+.cs-go .cs-ic svg{width:16px;height:16px;stroke:currentColor;fill:none}
+.cs-go.is-sent{background:var(--ink);color:var(--bg);box-shadow:none}
+.cs-go.is-sent .cs-ic{display:inline-flex;animation:icPop .45s cubic-bezier(.2,.9,.2,1.3) both}
+.cs-go:disabled{cursor:default}
+.cs-go:disabled:not(.is-sent){opacity:.7}
+.cs-pill.shake{animation:csShake .4s ease}
+.msg.ok{animation:msgIn .45s cubic-bezier(.22,1,.36,1) both}
+.cs-particle{position:fixed;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--signal);pointer-events:none;z-index:60;will-change:transform,opacity;transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .9s ease}
+.cs-particle.ink{background:var(--ink)}
+@keyframes csShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes icPop{from{transform:scale(.4)}to{transform:none}}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:560px){ .cs-pill{flex-direction:column;align-items:stretch;padding:8px;border-radius:22px} .cs-pill input{padding:10px 12px} .cs-go{width:100%} }
+
+/* ---------- footer ---------- */
+footer{padding:8px 0 40px}
+.foot{display:grid;grid-template-columns:1.2fr 1fr auto;gap:28px;align-items:start}
+.foot p{color:var(--muted);font-size:15px}
+.foot nav{display:flex;flex-direction:column;gap:2px}
+.foot nav a{text-decoration:none;color:var(--muted);padding:8px 0;font-size:15px}
+.foot nav a:hover{color:var(--ink)}
+.toggles{display:flex;gap:8px;flex-wrap:wrap}
+.toggles button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 16px;border-radius:12px;background:var(--raised);font:600 14px/44px var(--body);color:var(--ink)}
+.toggles button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.legal{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}
+@media (max-width:860px){ .foot{grid-template-columns:1fr} }
+
+@media (prefers-reduced-motion: reduce){ *,*::before,*::after{animation:none!important;transition:none!important} }
+
+/* ===== INVERTED PREVIEW: page black, white panels black, black panels white ===== */
+:root.inv{
+  --bg:#000000; --card:#0B0B0B; --raised:#1A1A1A; --ink:#FFFFFF; --muted:#A8A8A8; --line:#262626;
+  --night:#FFFFFF; --night-2:#F2F2F2; --night-3:#E4E4E4; --on-night:#0A0A0A; --night-muted:#5E5E5E;
+  --macron:#FFE14D; --on-signal:#0A0A0A;
+  --shadow:0 1px 0 rgba(255,255,255,.05),0 14px 36px rgba(0,0,0,.6); --shadow-lift:0 1px 0 rgba(255,255,255,.06),0 22px 48px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+.inv .night .logo{--macron:#0A0A0A}
+/* yellow is never text on white: inside the (now white) night panels, yellow words turn black */
+.inv .night .dotp,.inv .pn .tg .v,.inv .un .ready,.inv .field .fr,
+.inv .onebar span,.inv .tl.now .yr,.inv .track-key b,.inv .field:hover .ftap{color:#0A0A0A}
+.inv .night :focus-visible,.inv button.pn:focus-visible,.inv .un:focus-visible,.inv .field:focus-visible{outline-color:#0A0A0A}
+.inv .numlist .chip,.inv .revsteps .chip,.inv .pn.seed .ff{box-shadow:0 0 0 1.5px #0A0A0A}
+.inv .pn.seed,.inv button.pn[aria-pressed="true"]{box-shadow:0 0 0 2px #0A0A0A}
+.inv .pn.inferred{box-shadow:inset 0 0 0 1.5px #9A9A9A}
+.inv .field i{background:#BDBDBD}
+.inv .field i.hot{background:var(--signal);box-shadow:0 0 0 1.5px #0A0A0A}
+.inv .tree svg.links path{stroke:#9A9A9A}
+.inv .ccard{background:#F5F5F5}
+.inv .app{box-shadow:0 0 0 1px #E4E4E4 inset}
+.inv .rot i,.inv .un[aria-pressed="true"]{}
+.inv .seat .st::before,.inv .ready::before{box-shadow:0 0 0 1.5px #0A0A0A}
+.inv .track i,.inv .night .meter i{background:#0A0A0A}
+.inv .meter-key i{background:#0A0A0A}
+.inv .eq span.all{box-shadow:0 0 0 1.5px #0A0A0A}
+.inv .night .vs.us li .ic,.inv .plan.night li .ic{box-shadow:0 0 0 1.5px #0A0A0A}
+.inv .hero::before{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px)}
+.inv .hero-rule{background:var(--signal)}
+.inv .vd,.inv .ready::before{box-shadow:none}
+.inv .qi .av{background:#FFFFFF;color:#0A0A0A}
+.inv .qi.open{background:#141414}
+.inv .qd,.inv .qd::after{color:#FFFFFF}
+.inv .qd::after{background:#FFFFFF}
+.inv .courier{box-shadow:0 0 0 2px #0A0A0A,0 0 0 8px rgba(255,225,77,.25),0 10px 30px rgba(255,225,77,.7)}
+.inv .cs-go.is-sent{background:#FFFFFF;color:#0A0A0A}
+.inv .pick-row{box-shadow:0 0 0 2px #0A0A0A}
+.inv .pick-row .vd{box-shadow:0 0 0 1.5px #0A0A0A}
+/* full-width header: top bar spans the screen, hero runs edge to edge */
+body{overflow-x:clip}
+.top .wrap{max-width:none}
+#main>.hero{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0;box-shadow:none;min-height:min(88vh,860px)}
+/* the original ollinos.com hero (Sept 15 2026): Archivo 800 wide, lines rise out of their masks, then the marker sweeps */
+.hero h1{font-family:"Archivo",system-ui,sans-serif;font-weight:800;font-stretch:105%;font-size:clamp(40px,8.6vw,120px);line-height:1;letter-spacing:-.045em;margin-top:0}
+.hero::before{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:72px 72px;background-position:center top;-webkit-mask-image:radial-gradient(ellipse 70% 78% at 50% 42%,#000 20%,transparent 100%);mask-image:radial-gradient(ellipse 70% 78% at 50% 42%,#000 20%,transparent 100%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.28))}
+.m .hero h1 .ln>span{transform:translateY(112%);animation:rise 1s cubic-bezier(.22,1,.36,1) forwards}
+.m .hero h1 .ln:nth-child(1)>span{animation-delay:.12s}.m .hero h1 .ln:nth-child(2)>span{animation-delay:.3s}
+.m .hl{transition:background-size .8s cubic-bezier(.22,1,.36,1),color .35s ease .3s}
+.m .hl:not(.on){background-position:-3em 0}
+.hero h1 .hl{border-radius:0}
+.hero-rule{width:72px;height:1px;border-radius:0;margin:30px auto 0;background:var(--signal)}
+.m .hero-rule{animation:ruleIn .7s cubic-bezier(.22,1,.36,1) 1.6s forwards}
+.m .hero .lede.hfade{animation-delay:1.7s}
+.hero .label{letter-spacing:.3em;font-size:10.5px;gap:12px}
+.hero .label.hfade::before,.hero .label.hfade:not(.hunder)::after{content:"";width:28px;height:1px;background:#7C8390;opacity:.7}
+.hero .hunder::before,.hero .hunder::after{display:none}
+.hero .lede.hsub{max-width:none;font:500 clamp(19px,2vw,30px)/1.3 var(--display);letter-spacing:-.02em;color:var(--ink)}
+@media (max-width:699px){ .hero h1{font-size:clamp(40px,12vw,64px)} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ollin" viewBox="44 44 524 184">
+      <rect x="56" y="96" width="36" height="76" rx="13" fill="#FFE14D"/><rect x="102" y="56" width="36" height="92" rx="13" fill="#FFE14D"/><rect x="152" y="76" width="32" height="32" rx="11" fill="#FFE14D"/><rect x="148" y="118" width="36" height="98" rx="13" fill="#FFE14D"/>
+      <path fill="currentColor" d="M239.96 139.64Q239.96 127.28 245.78 117.44Q251.6 107.6 261.5 102.08Q271.4 96.56 283.28 96.56Q295.16 96.56 305.06 102.08Q314.96 107.6 320.66 117.44Q326.36 127.28 326.36 139.64Q326.36 152 320.6 161.9Q314.84 171.8 305 177.32Q295.16 182.84 283.28 182.84Q271.4 182.84 261.5 177.32Q251.6 171.8 245.78 161.9Q239.96 152 239.96 139.64ZM305.48 139.64Q305.48 128.48 299.42 121.82Q293.36 115.16 283.28 115.16Q273.08 115.16 267.02 121.76Q260.96 128.36 260.96 139.64Q260.96 150.8 267.02 157.46Q273.08 164.12 283.28 164.12Q293.36 164.12 299.42 157.4Q305.48 150.68 305.48 139.64Z M355.88 166.16H382.76V182H335.36V97.76H355.88Z M410.72 166.16H437.6V182H390.2V97.76H410.72Z M465.56 97.76V182H445.04V97.76Z M553.4 182H532.88L498.56 130.04V182H478.04V97.76H498.56L532.88 149.96V97.76H553.4Z"/>
+      <rect style="fill:var(--macron)" x="253.04" y="75.56" width="60.48" height="12.6" rx="4.03"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-dash" viewBox="0 0 24 24"><path d="M6 12h12" fill="none" stroke-width="3" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="ŌLLIN home"><svg role="img" aria-label="ŌLLIN" viewBox="0 0 524 184" width="97" height="34"><use href="#ollin"/></svg></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#run">Watch it work</a>
+      <a href="/client-mapping">Client mapping</a>
+      <a href="/campaigns">Campaigns</a>
+      <a href="/redeploy">Redeploy</a>
+      <a href="/how-we-work">How we work</a>
+    </nav>
+    <div class="top-cta">
+      <a class="signin" href="https://go.ollinos.com">Sign in</a>
+      <a class="btn btn-signal btn-sm navcta" id="navCta" href="#contact">Let’s talk <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <details class="menu">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav class="sheet" aria-label="Main (mobile)">
+        <a href="#run">Watch it work</a>
+        <a href="#how">How it works</a>
+        <a href="/client-mapping">Client mapping</a>
+        <a href="/campaigns">Campaigns</a>
+        <a href="/redeploy">Redeploy</a>
+        <a href="/how-we-work">How we work</a>
+        <a href="https://go.ollinos.com">Sign in to ŌLLIN GO</a>
+        <a href="#contact">Let’s talk</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- HERO: one big statement, the old site's editorial reveal -->
+  <section id="top" class="panel hero" aria-labelledby="h-hero">
+    <div class="hero-in">
+      <h1 id="h-hero">
+        <span class="ln"><span>Earn the</span></span>
+        <span class="ln"><span><span class="hl">conversation.</span></span></span>
+      </h1>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="lede hfade hsub">We find the signal. You build the relationship.</p>
+    </div>
+  </section>
+
+  <!-- ONE PRODUCT, TWO HALVES -->
+  <section id="one" class="stack" aria-labelledby="h-one" style="gap:var(--gap)">
+    <div class="panel slim bridge" data-r>
+      <div class="head">
+        <p class="label">One product · two halves</p>
+        <h2 id="h-one">ŌLLIN OS finds it. ŌLLIN GO runs it.</h2>
+      </div>
+      <p>Built as one system. <span>A workspace without the intelligence is just another inbox.</span></p>
+    </div>
+    <div class="row r-2 linkrow" id="linkRow">
+      <svg class="link-svg" id="linkSvg" aria-hidden="true"><path id="linkPath" d=""/></svg>
+      <span class="courier" id="courier" aria-hidden="true"></span><span class="ghost" aria-hidden="true"></span><span class="ghost" aria-hidden="true"></span><span class="ghost" aria-hidden="true"></span><span class="ghost" aria-hidden="true"></span><span class="ghost" aria-hidden="true"></span><span class="shock" id="shock" aria-hidden="true"></span>
+      <article class="panel night half" data-r>
+        <p class="label">The intelligence</p>
+        <div class="prod"><span>ŌLLIN OS</span></div>
+        <h2>Finds it<span class="dotp">.</span></h2>
+        <p class="lede">Spots the movement, checks every claim, and maps the whole account before your team takes a swing.</p>
+        <div class="field" id="field" role="button" tabindex="0" aria-label="Send the verified signal to ŌLLIN GO"><span class="fr">1 SIGNAL · VERIFIED</span><span class="fl">60 DATA POINTS IN</span><span class="ftap">TAP THE SIGNAL →</span></div>
+      </article>
+      <article class="panel half" data-r data-d="1">
+        <p class="label">The workspace</p>
+        <div class="prod"><span>ŌLLIN GO</span></div>
+        <h2>Runs it.</h2>
+        <p class="lede">One card per contact with the evidence and a ready draft, plus the next touch already scheduled. Nothing sends without your yes.</p>
+        <div class="queue" id="queue" aria-label="Example queue" aria-live="polite">
+          <div class="qi"><span class="av" aria-hidden="true">O</span><div><b>Omar Reyes</b><span>VP, Operations · Aldervane Freight</span><em class="qd" data-t="SIGNAL · $60M Series C, 12 days ago · draft ready"></em></div><span class="ready">READY</span></div>
+          <div class="qi"><span class="av" aria-hidden="true">S</span><div><b>Sofia Marin</b><span>VP, Talent Acquisition · Verrida Health</span><em class="qd" data-t="SIGNAL · 47 clinical roles in 21 days · draft ready"></em></div><span class="ready">READY</span></div>
+          <div class="qi"><span class="av" aria-hidden="true">D</span><div><b>Dana Rivera</b><span>Director, Supply Chain · Kestrelbrook Devices</span><em class="qd" data-t="SIGNAL · new Texas plant, 28 roles · draft ready"></em></div><span class="ready">READY</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- LIVE RUN -->
+  <section id="run" class="panel night" aria-labelledby="h-run" data-r>
+    <div class="run">
+      <div class="stack">
+        <p class="label">ŌLLIN OS · live run</p>
+        <h2 id="h-run">Watch it work<span class="dotp">.</span></h2>
+        <p class="lede">One account, start to finish. Every result is checked before you see it, and the gaps stay visible. It ends with a card waiting for you. <b>Nothing sends without your yes.</b></p>
+        <p class="label">Example account · not a real company</p>
+      </div>
+      <div class="term" id="term" role="img" aria-label="Example run on Aldervane Freight. Timing: Series C closed 12 days ago, window open. Signals: 60 million dollar Series C, East Coast operations hiring up three times in 30 days. Verified: 2 signals verified; routing budget unable to verify. Open roles: 4 operations manager roles in Boston, live postings. Account brief: regional buildout is outrunning regional hiring. First contact: Omar Reyes, VP Operations, in seat. Who else matters: Nadia Cole, COO; Priya Anand, Regional Ops; one blocker, never emailed. Drafts: 3 drafts, one per person, each grounded in verified facts. Then ŌLLIN GO: card ready, waiting for your yes. Checked at every step. Nothing sent.">
+        <div class="term-bar"><i></i><i></i><i></i><span>ollin-os · aldervane-freight</span><em class="term-clock" id="termClock">00:00</em></div>
+        <div class="term-body">
+          <div class="term-cmd"><span class="pr">$</span><span class="term-type" id="termType" data-t='run "Aldervane Freight"'></span><i class="term-cur" aria-hidden="true"></i></div>
+          <div class="rl"><b>Timing</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out">Series C closed 12 days ago · <mark>window open</mark></span></div>
+          <div class="rl"><b>Signals</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out">$60M Series C · East Coast ops hiring up 3× in 30 days</span></div>
+          <div class="rl"><b>Verified</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out"><mark>2 signals VERIFIED</mark> · routing budget: <span class="no">unable to verify</span></span></div>
+          <div class="rl"><b>Open roles</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out">4 operations manager roles · Boston · live postings</span></div>
+          <div class="rl"><b>Account brief</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out">Regional buildout is outrunning regional hiring</span></div>
+          <div class="rl"><b>First contact</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out"><mark>Omar Reyes</mark> · VP, Operations · in seat</span></div>
+          <div class="rl"><b>Who else matters</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out">Nadia Cole, COO · Priya Anand, Regional Ops · <span class="no">1 blocker, never emailed</span></span></div>
+          <div class="rl"><b>Drafts</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out">3 drafts, one per person · each grounded in verified facts</span></div>
+          <div class="rl handoff"><b>→ ŌLLIN GO</b><span class="st"><i class="sp"></i><em>✓</em></span><span class="out"><mark>Card ready.</mark> Waiting for your yes.</span></div>
+          <div class="term-done" id="termDone"><b>✓ Checked at every step</b><span>Nothing sent.</span></div>
+        </div>
+        <div class="term-foot"><div class="term-prog" aria-hidden="true"><i id="termProg"></i></div><button type="button" class="term-replay" id="termReplay">Run it again ↻</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUR CHECKS -->
+  <section id="how" class="panel" aria-labelledby="h-how" data-r>
+    <div class="head">
+      <p class="label">How it works · checked before you see it</p>
+      <h2 id="h-how">High confidence. Zero guesswork.</h2>
+      <p class="lede">Every claim is checked and arrives with its source attached. Nothing to re-read, re-find, or second-guess.</p>
+    </div>
+    <div class="tryrow" role="group" aria-label="Pick an example claim to check">
+      <span class="label">Try a claim</span>
+      <button class="chip" type="button" data-claim="0" aria-pressed="true">Aldervane Freight · $60M Series C</button>
+      <button class="chip" type="button" data-claim="1" aria-pressed="false">Verrida Health · 47 roles in 21 days</button>
+      <button class="chip" type="button" data-claim="2" aria-pressed="false">Kestrelbrook · "new CFO named"</button>
+    </div>
+    <ol class="checks" id="checks" style="list-style:none;padding:0">
+      <li class="rail" aria-hidden="true"></li>
+      <li class="step"><span class="n">01</span><h3>Source found</h3><p>A credible first-party or primary source.</p></li>
+      <li class="step"><span class="n">02</span><h3>Cross-checked</h3><p>Confirmed against an independent signal.</p></li>
+      <li class="step"><span class="n">03</span><h3>Live-confirmed</h3><p>Checked against the current system of record.</p></li>
+      <li class="step"><span class="n">04</span><h3>Final check</h3><p>A last review before anything reaches your team.</p></li>
+    </ol>
+    <p class="verdict" id="verdict" aria-live="polite"><i class="vd"></i><span>Passed every check. Shown to your team as verified, with the source attached.</span></p>
+    <div class="unknown">
+      <span><i class="vd"></i>Passed every check: shown as verified</span>
+      <span><i class="ud"></i>Failed a check: dropped, not hedged</span>
+      <span><i class="ud"></i>Unknown: shown as "unable to verify", never filled in</span>
+    </div>
+  </section>
+
+  <!-- THE DIFFERENCE -->
+  <section id="why" class="stack" aria-labelledby="h-why" style="gap:var(--gap)">
+    <div class="panel slim" data-r>
+      <div class="head">
+        <p class="label">The difference</p>
+        <h2 id="h-why">Most platforms give you more to sort. ŌLLIN does the sorting first.</h2>
+      </div>
+    </div>
+    <div class="row r-2">
+      <div class="panel vs them" data-r>
+        <div class="pile" aria-hidden="true"><div class="pile-rows"><i style="width:92%"></i><i style="width:74%"></i><i style="width:86%"></i><i style="width:63%"></i><i style="width:95%"></i><i style="width:70%"></i><i style="width:81%"></i><i style="width:58%"></i><i style="width:88%"></i><i style="width:77%"></i><i style="width:66%"></i><i style="width:90%"></i><i style="width:72%"></i><i style="width:84%"></i><i style="width:61%"></i><i style="width:93%"></i><i style="width:69%"></i><i style="width:80%"></i><i style="width:92%"></i><i style="width:74%"></i><i style="width:86%"></i><i style="width:63%"></i><i style="width:95%"></i><i style="width:70%"></i><i style="width:81%"></i><i style="width:58%"></i><i style="width:88%"></i><i style="width:77%"></i><i style="width:66%"></i><i style="width:90%"></i><i style="width:72%"></i><i style="width:84%"></i><i style="width:61%"></i><i style="width:93%"></i><i style="width:69%"></i><i style="width:80%"></i></div><span class="pile-cap">YOUR TEAM SORTS THIS</span></div>
+        <p class="label">Traditional sales intelligence</p>
+        <h3>More information to sort.</h3>
+        <ul>
+          <li><span class="ic"><svg><use href="#i-x"/></svg></span>Massive contact lists</li>
+          <li><span class="ic"><svg><use href="#i-x"/></svg></span>Verification stops at contact accuracy</li>
+          <li><span class="ic"><svg><use href="#i-x"/></svg></span>Missing context left for reps to research</li>
+          <li><span class="ic"><svg><use href="#i-x"/></svg></span>Individual contacts without the full buying picture</li>
+          <li><span class="ic"><svg><use href="#i-x"/></svg></span>More information for your team to sort</li>
+        </ul>
+      </div>
+      <div class="panel night vs us" data-r data-d="1">
+        <div class="pick" aria-hidden="true"><div class="pick-row"><span class="vd"></span><b>Aldervane Freight</b><span class="pick-s">$60M Series C · 12 days ago</span><span class="pick-v">VERIFIED</span></div><span class="pile-cap">ŌLLIN HANDS YOU THIS</span></div>
+        <p class="label">ŌLLIN</p>
+        <h3>Ready to use. Not another list.</h3>
+        <ul>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span>Every signal shows its source</li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span>Critical facts are cross-checked before they reach you</li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span>Unknowns stay unknown</li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span>Accounts, people, and relationships mapped together</li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span>Your team decides what happens next</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT MAPPING -->
+  <section id="mapping" class="panel night" aria-labelledby="h-mapping" data-r>
+    <div class="mush">
+      <div class="stack">
+        <p class="label">Client mapping · see the whole account</p>
+        <h2 id="h-mapping">The VP didn't answer? Don't get single-threaded.</h2>
+        <p class="lede">ŌLLIN starts with the person you found, then maps the buyers, blockers, influencers and operators around them. When one contact goes quiet, your team already knows where to go next.</p>
+        <ol class="numlist">
+          <li><span class="chip">01</span><div><b>Start with the person you found</b><p>One contact is the seed. ŌLLIN builds outward.</p></div></li>
+          <li><span class="chip">02</span><div><b>Map the account</b><p>The people around them, not just more names.</p></div></li>
+          <li><span class="chip">03</span><div><b>Know what's verified</b><p>Confirmed lines stay solid. Inferred ones are clearly marked.</p></div></li>
+          <li><span class="chip">04</span><div><b>Give every person a reason to reply</b><p>Different roles care about different things.</p></div></li>
+        </ol>
+      </div>
+      <div>
+        <div class="tree" id="tree" role="group" aria-label="Example org map for Aldervane Freight. Omar Reyes, VP Operations, was found first. Above him: Nadia Cole, COO, economic buyer, verified. Beside him: Leo Fontaine, Director of Finance and Planning, blocker, verified. Under him: Priya Anand, Director Regional Ops, evaluator, verified, and Marcus Vale, Senior Manager East Coast, influencer, reporting line inferred.">
+          <svg class="links" viewBox="0 0 600 470" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M300 92 C300 132 150 132 150 172"/>
+            <path d="M300 92 C300 132 480 132 480 172"/>
+            <path d="M150 242 C150 292 108 292 108 356"/>
+            <path class="inf" d="M150 242 C150 292 312 292 312 356"/>
+          </svg>
+          <button type="button" class="pn l1" style="left:50%;top:13%" data-why="Owns the budget the East Coast buildout runs on." aria-pressed="false"><b>Nadia Cole</b><small>Chief Operating Officer</small><span class="tg">Econ. buyer · <span class="v">verified</span></span></button>
+          <button type="button" class="pn l2 seed" style="left:25%;top:44%" data-why="Running a region with no regional leader in seat." aria-pressed="false"><span class="ff">FOUND FIRST</span><b>Omar Reyes</b><small>VP, Operations</small><span class="tg">Champion · <span class="v">verified</span></span></button>
+          <button type="button" class="pn l2" style="left:80%;top:44%" data-why="Signs off on new spend before Q4. Worth winning early." aria-pressed="false"><b>Leo Fontaine</b><small>Dir. Finance &amp; Planning</small><span class="tg">Blocker · <span class="v">verified</span></span></button>
+          <button type="button" class="pn l3" style="left:18%;top:84%" data-why="Will judge whether the people placed can actually do the work." aria-pressed="false"><b>Priya Anand</b><small>Director, Regional Ops</small><span class="tg">Evaluator · <span class="v">verified</span></span></button>
+          <button type="button" class="pn l3 inferred" style="left:52%;top:84%" data-why="Feels the gap every day. Reporting line inferred, so it's marked." aria-pressed="false"><b>Marcus Vale</b><small>Sr. Manager, East Coast</small><span class="tg">Influencer · line inferred</span></button>
+        </div>
+        <p class="whyline" id="whyLine" aria-live="polite"><span class="label">Tap a person</span><span id="whyText">to see why they'd care.</span></p>
+        <div class="legend" aria-hidden="true"><span><i></i>Confirmed</span><span><i class="d"></i>Inferred, clearly marked</span><span>Example data</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ŌLLIN GO -->
+  <section id="go" class="panel" aria-labelledby="h-go" data-r>
+    <div class="go">
+      <div class="stack">
+        <p class="label">ŌLLIN GO · where the work runs</p>
+        <h2 id="h-go">Everything ŌLLIN finds lands in one card.</h2>
+        <p class="lede">GO is the workspace at go.ollinos.com. Your team reviews each card, adjusts it, and sends it from there.</p>
+        <ul class="elist">
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span><span><b>One card, everything on it.</b> <span class="t">The org, the contact and the draft, every line tagged with where it came from.</span></span></li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span><span><b>Multi-touch, mapped to the account.</b> <span class="t">Each contact gets their own angle and sequence. Coordinated, not copy-pasted.</span></span></li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span><span><b>Grounded in facts. Audited.</b> <span class="t">Every draft shows how many verified facts it stands on. "Not tracked yet" is shown as-is.</span></span></li>
+          <li><span class="ic"><svg><use href="#i-check"/></svg></span><span><b>Nothing sends without your yes.</b> <span class="t">It arrives prepared, next touch scheduled. A person hits Let's go. Always.</span></span></li>
+        </ul>
+        <p class="label">Already a customer? <a class="tlink" href="https://go.ollinos.com">Sign in at go.ollinos.com ↗</a></p>
+      </div>
+      <div>
+        <div class="app" id="app">
+          <div class="ql" role="group" aria-label="Up next: pick an example account">
+            <span class="label">Up next</span>
+            <button class="un" type="button" data-p="aldervane" aria-pressed="true"><b>Omar Reyes</b><small>VP, Operations · Aldervane Freight</small><span class="ready">READY</span></button>
+            <button class="un" type="button" data-p="verrida" aria-pressed="false"><b>Sofia Marin</b><small>VP, Talent Acquisition · Verrida Health</small><span class="ready">READY</span></button>
+            <button class="un" type="button" data-p="kestrelbrook" aria-pressed="false"><b>Dana Rivera</b><small>Director, Supply Chain · Kestrelbrook Devices</small><span class="ready">READY</span></button>
+            <div class="rot" aria-hidden="true"><i id="rotbar"></i></div>
+          </div>
+          <article class="ccard" id="ccard" aria-label="Example contact card">
+            <div class="hd">
+              <div class="who"><span class="av" data-g="init" aria-hidden="true">O</span><div><h3 data-g="name">Omar Reyes</h3><p class="role"><span data-g="title">VP, Operations</span> · <span data-g="company">Aldervane Freight</span></p></div></div>
+              <span class="verified">VERIFIED</span>
+            </div>
+            <p class="meta" data-g="meta">o.reyes@aldervane.example · BOSTON, MA · 500–1000</p>
+            <div class="blk">
+              <span class="bt">01 · WHAT WE KNOW · THE ORG</span>
+              <div class="fact"><span class="k">SIGNAL</span><span data-g="signal">$60M Series C; East Coast ops hiring up 3× in 30 days<span class="eng">SIGNAL · SOURCED</span></span></div>
+              <div class="fact"><span class="k">MONEY</span><span data-g="money">Series C closed 12 days ago<span class="eng">TIMING · DATED</span></span></div>
+              <div class="fact"><span class="k">BUYER</span><span data-g="buyer"><em class="dim">not tracked yet</em></span></div>
+            </div>
+            <div class="blk">
+              <span class="bt">02 · WHAT WE KNOW · THE CONTACT</span>
+              <div class="fact"><span class="k">WHY</span><span data-g="why">Owns the East Coast buildout; no regional leader in seat<span class="eng">COMPANY INTEL</span></span></div>
+              <div class="fact"><span class="k">HOOK</span><span data-g="hook">Expansion is outrunning regional hiring</span></div>
+            </div>
+            <p class="draft" data-g="draft">Running Operations at a company scaling a whole region means you're hiring for a team that doesn't exist yet, on a clock you didn't set…</p>
+            <div class="cfoot">
+              <span class="gr"><i class="vd"></i><span data-g="grounded">GROUNDED IN 5 FACTS</span></span>
+              <span class="aud" data-g="audit"><b>AUDITED ✓</b></span>
+              <span class="letsgo" aria-hidden="true">Let's go <span>»</span></span>
+            </div>
+          </article>
+        </div>
+        <div class="note"><span>NOTHING SENDS WITHOUT YOUR YES</span><span>EXAMPLE DATA · NOT REAL CONTACTS</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REDEPLOY -->
+  <section id="redeploy" class="panel night" aria-labelledby="h-redeploy" data-r>
+    <div class="rd2">
+      <div class="stack">
+        <p class="label">ELY · talent redeployment</p>
+        <h2 id="h-redeploy">Your consultant is rolling off. ŌLLIN finds the next seat<span class="dotp">.</span></h2>
+        <p class="lede">Same system, run backwards. Start with the résumé, not the account. ŌLLIN finds live demand that fits, checks it, maps who owns the need, and drafts the pitch before your talent leaves payroll.</p>
+        <ol class="revsteps">
+          <li><span class="chip">01</span><div><b>Start with the résumé</b><span>Skills, seniority, roll-off date.</span></div></li>
+          <li><span class="chip">02</span><div><b>Find live demand</b><span>Your CRM first, then public roles.</span></div></li>
+          <li><span class="chip">03</span><div><b>Check every role</b><span>Live, current, a real match. Not a keyword match.</span></div></li>
+          <li><span class="chip">04</span><div><b>Map the buyer, draft the pitch</b><span>Existing clients first. You approve.</span></div></li>
+        </ol>
+        <p class="label" style="margin-top:4px">The candidate stays anonymous. The résumé is never forwarded.</p>
+      </div>
+      <div class="runway" id="runway" data-r aria-label="Example redeployment runway">
+        <div class="who">
+          <div><b>Senior data engineer</b><small>Coming available · rolls off Dec 12</small></div>
+          <span class="anon">CANDIDATE ANONYMOUS</span>
+        </div>
+        <div class="track" aria-hidden="true"><i></i></div>
+        <div class="track-key"><span>TODAY</span><b>19 DAYS LEFT</b><span>ROLL-OFF</span></div>
+        <p class="label">Next seats found</p>
+        <ul class="seats">
+          <li class="seat"><b>Marrowfield Platforms</b><small>Data platform lead · existing client · CRM need</small><span class="st">VERIFIED</span></li>
+          <li class="seat"><b>Verrida Health</b><small>Senior data engineer · live posting, 6 days old</small><span class="st">VERIFIED</span></li>
+          <li class="seat held"><b>Kestrelbrook Devices</b><small>Posting found, but closed last week</small><span class="st">DROPPED</span></li>
+        </ul>
+        <p class="label" style="margin:0">Example data · not real candidates or roles</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOU DECIDE -->
+  <section class="row r-12 decide" aria-labelledby="h-decide">
+    <div class="photo" data-r>
+      <img src="/assets/walk.jpg" alt="A woman walks past a glass office lobby with a coffee and a folio, heading to a meeting" width="2000" height="1100" loading="lazy">
+    </div>
+    <div class="panel decide-copy" data-r data-d="1">
+      <p class="label">Human on the trigger</p>
+      <h2 id="h-decide">It prepares. <span>You decide.</span></h2>
+      <p class="lede">ŌLLIN does the research, the checking and the draft. Your team makes the call. The relationship was always yours.</p>
+      <div class="flow" aria-label="Data appears, gets checked, becomes useful, you decide">
+        <span>DATA APPEARS</span><em aria-hidden="true">→</em><span>GETS CHECKED</span><em aria-hidden="true">→</em><span>BECOMES USEFUL</span><em aria-hidden="true">→</em><span class="you">YOU DECIDE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section id="proof" class="stack" aria-labelledby="h-proof" style="gap:var(--gap)">
+    <div class="panel banner" data-r>
+      <h2 id="h-proof" class="sr">Proof</h2>
+      <p>Same hustle. No wasted swings.</p>
+      <span class="label">Where a seller's week goes</span>
+    </div>
+    <div class="row r-2">
+      <div class="panel stat" data-r>
+        <div class="num"><span data-count="73">73</span><small>%</small></div>
+        <div class="meter" aria-hidden="true"><i style="width:73%"></i></div>
+        <p>of B2B buyers avoid suppliers that send irrelevant outreach. Give them a reason to listen.</p>
+        <a class="src" href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience" target="_blank" rel="noopener noreferrer">Source: Gartner · June 2025 · 632 B2B buyers, surveyed Aug–Sep 2024</a>
+      </div>
+      <div class="panel night stat" data-r data-d="1">
+        <div class="num"><span data-count="40">40</span><small>%</small></div>
+        <div class="meter" aria-hidden="true"><i style="width:40%"></i></div>
+        <p>of a seller's time goes to actually selling. The rest goes to everything around it.</p>
+        <a class="src" href="https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/" target="_blank" rel="noopener noreferrer">Source: Salesforce · State of Sales 2026 · 4,050 sales professionals, surveyed Aug–Sep 2025</a>
+      </div>
+    </div>
+    <figure class="panel quote" data-r style="margin:0">
+      <span class="qb" aria-hidden="true"></span>
+      <div>
+        <blockquote>“The AI is smart on this one, and the data it finds—and how it validates itself—this is one of a kind.”</blockquote>
+        <figcaption>— Sr. Executive at Bullhorn <span class="label">Published with permission</span></figcaption>
+      </div>
+    </figure>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" class="stack" aria-labelledby="h-rules" style="gap:var(--gap)">
+    <div class="panel slim" data-r>
+      <div class="head">
+        <p class="label">The rules</p>
+        <h2 id="h-rules">Three things it will never do.</h2>
+        <p class="lede">Not guardrails we added. The way it was built.</p>
+      </div>
+    </div>
+    <div class="row r-3">
+      <article class="panel night rule" data-r>
+        <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        <h3>Never invents.</h3>
+        <p>Verifiable sources only. No made-up companies, people, or facts. Empty beats plausible.</p>
+      </article>
+      <article class="panel rule" data-r data-d="1">
+        <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
+        <h3>Never softens.</h3>
+        <p>A claim that fails a check is dropped, not hedged, not "likely." You see the real signal, unknowns included.</p>
+      </article>
+      <article class="panel night rule" data-r data-d="2">
+        <span class="ri" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <h3>Nothing sends without your yes.</h3>
+        <p>ŌLLIN prepares. Your team reviews and decides. Always. Approval is not send.</p>
+      </article>
+    </div>
+    <div class="panel statement" data-r>
+      <p>Verification is the mechanism. <span>Better decisions are the product.</span></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="row r-12" aria-labelledby="h-contact">
+    <div class="panel night cta-photo" data-r>
+      <div class="photo"><img src="/assets/cafe.jpg" alt="Colleagues in conversation at a sidewalk café" width="1880" height="1060" loading="lazy"></div>
+      <p class="label">30 minutes · your account · live</p>
+      <h2 id="h-contact">Let’s talk<span class="dotp">.</span></h2>
+      <p class="lede">Name one account you’re working now. We’ll show you what ŌLLIN finds, and what you’d send. Then you go sell.</p>
+    </div>
+    <div class="panel" data-r data-d="1">
+      <form class="form" id="csForm" novalidate>
+        <h3 style="font-family:var(--display);font-weight:700;font-size:22px">Leave a work email.</h3>
+        <label for="email">Work email</label>
+        <div class="cs-pill" id="csPill">
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required aria-describedby="csMsg">
+          <button class="btn btn-signal cs-go" type="submit" id="csSend"><span class="cs-ic" aria-hidden="true"><svg viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="cs-tx">Let’s talk →</span></button>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="msg" id="csMsg" role="status" aria-live="polite"></p>
+        <p class="fine">NO LIST · NO NEWSLETTER · NO TRACKER · A PERSON REPLIES WITHIN ONE BUSINESS DAY</p>
+        <p style="color:var(--muted);font-size:15px">Prefer email? <a href="mailto:marcos@ollinos.com">marcos@ollinos.com</a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="panel">
+      <div class="foot">
+        <div class="stack" style="gap:14px">
+          <a class="logo" href="#top" aria-label="ŌLLIN, back to top"><svg role="img" aria-label="ŌLLIN" viewBox="0 0 524 184" width="97" height="34"><use href="#ollin"/></svg></a>
+          <p>Intelligence for real work. ŌLLIN, like the glyph: always in motion.</p>
+        </div>
+        <nav aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/client-mapping">Client mapping</a>
+          <a href="/campaigns">Campaigns</a>
+          <a href="/redeploy">Redeploy</a>
+          <a href="/how-we-work">How we work</a>
+          <a href="https://go.ollinos.com">Sign in to ŌLLIN GO</a>
+          <a href="mailto:marcos@ollinos.com">marcos@ollinos.com</a>
+        </nav>
+        <div class="toggles">
+          <button type="button" id="pauseBtn" aria-pressed="false">Pause motion</button>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© 2026 ŌLLIN · by <a href="https://elipangroup.com">ELIPAN Group</a></span>
+        <span>Photos are concept imagery. Cards and org maps use example data, not real contacts.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document.documentElement, motion=d.classList.contains('m');
+  function paused(){return d.classList.contains('paused')}
+
+  /* ---------- reveal on scroll (fires once the section is in the reading area) ---------- */
+  var els=[].slice.call(document.querySelectorAll('[data-r], #field, #queue, #checks, #tree, .stat, #runway'));
+  function show(el){ if(el.classList.contains('in')) return; el.classList.add('in'); el.dispatchEvent(new Event('reveal')); }
+  if(motion && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -22% 0px',threshold:0.12});
+    els.forEach(function(el){ io.observe(el); });
+    // Safety net: anything already scrolled past (anchor jumps, restored scroll) shows at once.
+    function sweep(){ els.forEach(function(el){ if(el.getBoundingClientRect().bottom<0) show(el); }); }
+    addEventListener('scroll',sweep,{passive:true}); addEventListener('load',sweep);
+    addEventListener('beforeprint',function(){ els.forEach(show); });
+  } else { els.forEach(show); }
+
+  /* ---------- item pop-in, same as the live site: each piece rises in once it's in the reading area ---------- */
+  var items=[].slice.call(document.querySelectorAll('main .head, .bridge > p, .half > *, .run .stack > *, .term, .numlist li, .elist li, .vs > *, .vs li, .plan > *, .plan li, .rule, .proofs li, .revsteps li, .stat, .quote, .statement p, .decide .photo, .decide-copy > *, .cta-photo > *, .form > *, .founder > *, .runway, .tree, .app, .checks .step, .unknown, .banner'));
+  items=items.filter(function(el,i,a){ return a.indexOf(el)===i && !el.closest('.hero'); });
+  if(motion && 'IntersectionObserver' in window){
+    items.forEach(function(el){ el.classList.add('rv'); });
+    var io2=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io2.unobserve(e.target);} }); },{rootMargin:'0px 0px -34% 0px',threshold:.28});
+    items.forEach(function(el){ io2.observe(el); });
+    // Safety net: anything scrolled past, or the bottom of the page, shows at once.
+    function sweep2(){ var end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+      items.forEach(function(el){ var r=el.getBoundingClientRect(); if(r.bottom<0 || (end && r.top<innerHeight)) el.classList.add('in'); }); }
+    addEventListener('scroll',sweep2,{passive:true}); addEventListener('load',sweep2);
+    addEventListener('beforeprint',function(){ items.forEach(function(el){ el.classList.add('in'); }); });
+  }
+
+  /* ---------- hero: marker sweeps behind each highlighted line once it lands ---------- */
+  [].slice.call(document.querySelectorAll('.hero .hl')).forEach(function(el,i){ if(motion) setTimeout(function(){ el.classList.add('on'); },1150+i*160); else el.classList.add('on'); });
+
+
+  /* ---------- live run: typed command, one result at a time, then the card ---------- */
+  (function(){
+    var sec=document.getElementById('run'), lines=[].slice.call(sec.querySelectorAll('.rl')), typ=document.getElementById('termType'),
+        done=document.getElementById('termDone'), prog=document.getElementById('termProg'), clk=document.getElementById('termClock'), T=[], tick=null, ran=false;
+    function clear(){ T.forEach(clearTimeout); T=[]; clearInterval(tick); tick=null; }
+    function at(ms,f){ T.push(setTimeout(f,ms)); }
+    function finished(){ clear(); typ.textContent=typ.dataset.t; lines.forEach(function(l){ l.classList.add('show','ok'); }); done.classList.add('show'); prog.style.width='100%'; clk.textContent='00:42'; }
+    function reset(){ clear(); typ.textContent=''; lines.forEach(function(l){ l.classList.remove('show','ok'); }); done.classList.remove('show'); prog.style.width='0'; clk.textContent='00:00'; }
+    function run(){
+      if(!motion||paused()){ finished(); return; }
+      reset(); ran=true; var txt=typ.dataset.t, t=0;
+      for(var i=1;i<=txt.length;i++)(function(i){ at(i*28,function(){ typ.textContent=txt.slice(0,i); }); })(i);
+      t=txt.length*28+350; var s0=Date.now()+t;
+      at(t,function(){ tick=setInterval(function(){ var s=Math.min(42,Math.round((Date.now()-s0)/1000*6)); clk.textContent='00:'+('0'+s).slice(-2); },120); });
+      lines.forEach(function(l,k){ at(t+k*640,function(){ l.classList.add('show'); }); at(t+k*640+440,function(){ l.classList.add('ok'); prog.style.width=((k+1)/lines.length*100)+'%'; }); });
+      var end=t+lines.length*640+300;
+      at(end,function(){ done.classList.add('show'); clearInterval(tick); clk.textContent='00:42'; });
+    }
+    document.getElementById('termReplay').addEventListener('click',run);
+    document.addEventListener('ollin:pause',function(){ if(paused()) finished(); });
+    if(!motion){ finished(); return; }
+    reset();
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting && !ran){ setTimeout(run,500); io.disconnect(); } },{threshold:.35}); io.observe(sec);
+    } else finished();
+  })();
+
+  /* ---------- haystack field: 60 points, one signal ---------- */
+  var field=document.getElementById('field');
+  for(var i=0;i<60;i++){
+    var dot=document.createElement('i'), hot=(i===37);
+    if(hot){ dot.className='hot'; dot.style.left='62%'; dot.style.top='38%'; }
+    else{ dot.style.left=(4+((i*37)%90))+'%'; dot.style.top=(12+((i*53)%70))+'%'; }
+    field.appendChild(dot);
+  }
+
+  /* ---------- four checks: pick a claim, watch it run (one of them gets dropped) ---------- */
+  var checks=document.getElementById('checks'), steps=[].slice.call(checks.querySelectorAll('.step')), chips=[].slice.call(document.querySelectorAll('.chip[data-claim]')),
+      verdict=document.getElementById('verdict'), vtext=verdict.querySelector('span'), ckT=[];
+  var CLAIMS=[
+    {failAt:-1, ok:'Passed every check. Shown to your team as verified, with the source attached.'},
+    {failAt:-1, ok:'Passed every check. The hiring surge is real and the roles are live today.'},
+    {failAt:1,  ok:'Dropped at the cross-check. No independent source backs it, so it never reaches your team. Not hedged, not "likely."'}
+  ];
+  function runClaim(k,animate){
+    ckT.forEach(clearTimeout); ckT=[]; var c=CLAIMS[k], gap=animate?520:0;
+    chips.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.claim==String(k)?'true':'false'); });
+    steps.forEach(function(st,i){ st.classList.remove('on','fail','off'); st.querySelector('.n').textContent='0'+(i+1); });
+    checks.style.setProperty('--p',0); verdict.classList.add('wait'); verdict.classList.remove('drop'); vtext.textContent='Checking…';
+    steps.forEach(function(st,i){
+      ckT.push(setTimeout(function(){
+        if(c.failAt>=0 && i>c.failAt){ st.classList.add('off'); return; }
+        if(i===c.failAt){ st.classList.add('fail'); st.querySelector('.n').textContent='✕'; }
+        else st.classList.add('on');
+        checks.style.setProperty('--p',(i+1)/steps.length);
+      },150+i*gap));
+    });
+    ckT.push(setTimeout(function(){ verdict.classList.remove('wait'); verdict.classList.toggle('drop',c.failAt>=0); vtext.textContent=c.ok; },150+steps.length*gap+100));
+  }
+  chips.forEach(function(b){ b.addEventListener('click',function(){ runClaim(+b.dataset.claim,motion); }); });
+  if(motion) checks.addEventListener('reveal',function(){ runClaim(0,true); }); else runClaim(0,false);
+
+  /* ---------- one yellow button at a time: the top-bar button steps aside while the closing section is on screen ---------- */
+  var top=document.querySelector('.top'), contactEl=document.getElementById('contact');
+  function navState(){ var r=contactEl.getBoundingClientRect(); top.classList.toggle('twin', r.top < innerHeight*.8 && r.bottom > 0); }
+  addEventListener('scroll',navState,{passive:true}); addEventListener('resize',navState); navState();
+
+  /* ---------- OS -> GO: the verified signal travels into the queue ---------- */
+  var linkRow=document.getElementById('linkRow'), svgL=document.getElementById('linkSvg'), pathL=document.getElementById('linkPath'), courier=document.getElementById('courier'),
+      queueEl=document.getElementById('queue'), hotDot=null, flying=false, firstDone=false, linkTimer=null, linkVisible=false;
+  function hotEl(){ return hotDot||(hotDot=field.querySelector('i.hot')); }
+  function centre(el){ var r=el.getBoundingClientRect(), b=linkRow.getBoundingClientRect(); return {x:r.left-b.left+r.width/2, y:r.top-b.top+r.height/2}; }
+  function layoutLink(){
+    var a=centre(hotEl()), q=queueEl.querySelector('.qi .av'); if(!q) return; var t=centre(q), d;
+    var stacked = t.y > a.y + 150 && Math.abs(t.x-a.x) < linkRow.clientWidth*0.35;
+    if(stacked){ var my=(a.y+t.y)/2; d='M'+a.x+' '+a.y+' C'+a.x+' '+(my)+' '+t.x+' '+(my)+' '+t.x+' '+t.y; }
+    else { var mx=(a.x+t.x)/2; d='M'+a.x+' '+a.y+' C'+(mx)+' '+a.y+' '+(mx)+' '+t.y+' '+t.x+' '+t.y; }
+    svgL.setAttribute('viewBox','0 0 '+linkRow.clientWidth+' '+linkRow.clientHeight); pathL.setAttribute('d',d);
+  }
+  var ghosts=[].slice.call(linkRow.querySelectorAll('.ghost')), shock=document.getElementById('shock'), typeT=null;
+  function typeInto(el){
+    clearInterval(typeT); var full=el.dataset.t, i=0; el.textContent=''; el.classList.remove('done');
+    typeT=setInterval(function(){ i++; el.textContent=full.slice(0,i); if(i>=full.length){ clearInterval(typeT); el.classList.add('done'); } },22);
+  }
+  function rotateQueue(){
+    var items=queueEl.querySelectorAll('.qi'), last=items[items.length-1];
+    [].forEach.call(items,function(q){ q.classList.remove('arrive','open'); var d=q.querySelector('.qd'); if(d){ d.textContent=''; } });
+    queueEl.insertBefore(last,items[0]);
+    void last.offsetWidth; last.classList.add('arrive','open');
+    var qd=last.querySelector('.qd'); if(qd){ if(motion) typeInto(qd); else { qd.textContent=qd.dataset.t; qd.classList.add('done'); } }
+  }
+  function collapse(on){
+    var fr=field.getBoundingClientRect(), h=hotEl().getBoundingClientRect(), hx=h.left+h.width/2, hy=h.top+h.height/2;
+    [].forEach.call(field.querySelectorAll('i:not(.hot)'),function(d,i){
+      if(on){ var r=d.getBoundingClientRect(); d.style.transition='transform .75s cubic-bezier(.6,0,.35,1) '+(i%12)*12+'ms, opacity .75s ease '+(i%12)*12+'ms';
+        d.style.transform='translate('+(hx-(r.left+r.width/2))+'px,'+(hy-(r.top+r.height/2))+'px) scale(.3)'; d.style.opacity='0'; }
+      else { d.style.transition='transform 1.1s cubic-bezier(.22,1,.36,1) '+(i%15)*25+'ms, opacity 1.1s ease '+(i%15)*25+'ms'; d.style.transform=''; d.style.opacity=''; }
+    });
+  }
+  function impact(target){
+    shock.style.left=target.x+'px'; shock.style.top=target.y+'px'; shock.classList.remove('go'); void shock.offsetWidth; shock.classList.add('go');
+    var goP=queueEl.closest('.half'); goP.classList.remove('hit'); void goP.offsetWidth; goP.classList.add('hit');
+  }
+  function send(){
+    if(flying) return; layoutLink();
+    var h=hotEl(), small=matchMedia('(max-width:960px)').matches;
+    if(!motion){ rotateQueue(); return; }
+    flying=true;
+    collapse(true); h.classList.add('charge');
+    setTimeout(function(){
+      h.classList.remove('charge');
+      if(small){ rotateQueue(); var q=queueEl.querySelector('.qi .av'); impact(centre(q)); collapse(false); flying=false; return; }
+      var L=pathL.getTotalLength(), t0=null, dur=1150, trail=[];
+      pathL.style.strokeDasharray=L+' '+L; pathL.style.strokeDashoffset=L; pathL.style.animation='none';
+      courier.style.opacity='1'; ghosts.forEach(function(g){ g.style.opacity='0'; });
+      function step(ts){
+        if(!t0) t0=ts; var p=Math.min(1,(ts-t0)/dur), e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2, pt=pathL.getPointAtLength(L*e);
+        courier.style.transform='translate('+pt.x+'px,'+pt.y+'px) rotate('+(e*270)+'deg)';
+        pathL.style.strokeDashoffset=L*(1-e);
+        ghosts.forEach(function(g,k){ var ek=Math.max(0,e-(k+1)*0.035), gp=pathL.getPointAtLength(L*ek);
+          g.style.transform='translate('+gp.x+'px,'+gp.y+'px) scale('+(1-(k+1)*.14)+')'; g.style.opacity=(p<1&&e>0.02)?String(.55-(k*.1)):'0'; });
+        if(p<1) requestAnimationFrame(step);
+        else {
+          courier.style.opacity='0'; ghosts.forEach(function(g){ g.style.opacity='0'; });
+          impact(pt); rotateQueue();
+          setTimeout(function(){ pathL.style.strokeDasharray=''; pathL.style.strokeDashoffset=''; pathL.style.animation=''; collapse(false); flying=false; },700);
+        }
+      }
+      requestAnimationFrame(step);
+    },780);
+  }
+  function loopLink(){ clearTimeout(linkTimer); if(!motion) return; linkTimer=setTimeout(function(){ if(linkVisible && !paused()) send(); loopLink(); },7000); }
+  field.addEventListener('click',send);
+  field.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); send(); } });
+  addEventListener('resize',function(){ layoutLink(); });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ linkVisible=es[0].isIntersecting;
+      if(linkVisible){ layoutLink(); linkRow.classList.add('live'); if(!firstDone && motion && !paused()){ firstDone=true; setTimeout(send,700); } }
+    },{threshold:.45}).observe(linkRow);
+  } else { linkRow.classList.add('live'); }
+  setTimeout(layoutLink,400); loopLink();
+
+  /* ---------- Client mapping: tap a person to see why they'd care ---------- */
+  var people=[].slice.call(document.querySelectorAll('#tree button.pn')), whyText=document.getElementById('whyText'), whyLab=document.querySelector('#whyLine .label');
+  people.forEach(function(b){ b.addEventListener('click',function(){
+    people.forEach(function(o){ o.setAttribute('aria-pressed', o===b?'true':'false'); });
+    whyLab.textContent=b.querySelector('b').textContent; whyText.textContent=b.dataset.why;
+  }); });
+
+  /* ---------- counters (final value is in the HTML; counting is a bonus) ---------- */
+  [].slice.call(document.querySelectorAll('[data-count]')).forEach(function(el){
+    var host=el.closest('.stat'); if(!motion||!host) return;
+    var to=parseFloat(el.dataset.count), dec=(el.dataset.count.split('.')[1]||'').length;
+    el.textContent=(0).toFixed(dec);
+    host.addEventListener('reveal',function(){
+      var t0=performance.now();
+      (function tick(t){ var p=Math.min(1,(t-t0)/1100), e=1-Math.pow(1-p,3); el.textContent=(to*e).toFixed(dec); if(p<1) requestAnimationFrame(tick); })(t0);
+    });
+  });
+
+  /* ---------- map path lengths ---------- */
+  [].slice.call(document.querySelectorAll('#tree path:not(.inf)')).forEach(function(p){ try{ p.style.setProperty('--len',Math.ceil(p.getTotalLength())); }catch(e){} });
+
+  /* ---------- ŌLLIN GO: three different accounts, clickable + auto-rotating ---------- */
+  var P={
+    aldervane:{init:'O',name:'Omar Reyes',title:'VP, Operations',company:'Aldervane Freight',meta:'o.reyes@aldervane.example · BOSTON, MA · 500–1000',
+      signal:'$60M Series C; East Coast ops hiring up 3× in 30 days<span class="eng">SIGNAL · SOURCED</span>',money:'Series C closed 12 days ago<span class="eng">TIMING · DATED</span>',
+      buyer:'<em class="dim">not tracked yet</em>',why:'Owns the East Coast buildout; no regional leader in seat<span class="eng">COMPANY INTEL</span>',hook:'Expansion is outrunning regional hiring',
+      grounded:'GROUNDED IN 5 FACTS',audit:'<b>AUDITED ✓</b>',draft:"Running Operations at a company scaling a whole region means you're hiring for a team that doesn't exist yet, on a clock you didn't set…"},
+    verrida:{init:'S',name:'Sofia Marin',title:'VP, Talent Acquisition',company:'Verrida Health',meta:'s.marin@verrida.example · CHICAGO, IL · 1000–5000',
+      signal:'6 new clinic openings announced; 47 clinical roles opened in 21 days<span class="eng">SIGNAL · SOURCED</span>',money:'Acquisition financing closed 3 weeks ago<span class="eng">TIMING · DATED</span>',
+      buyer:'CHRO identified and verified<span class="eng">CLIENT MAP</span>',why:'Owns talent acquisition through a multi-site expansion<span class="eng">COMPANY INTEL</span>',hook:'Hiring volume is rising faster than recruiting capacity',
+      grounded:'GROUNDED IN 6 FACTS',audit:'<b>AUDITED ✓</b>',draft:'Six clinic openings can turn recruiting into a throughput problem fast. Your hiring demand is climbing while the team responsible for filling it appears unchanged…'},
+    kestrelbrook:{init:'D',name:'Dana Rivera',title:'Director, Supply Chain',company:'Kestrelbrook Devices',meta:'d.rivera@kestrelbrook.example · DALLAS, TX · 500–1000',
+      signal:'New Texas plant announced; 28 operations and maintenance roles posted in 14 days<span class="eng">SIGNAL · SOURCED</span>',money:'$42M capex expansion disclosed this quarter<span class="eng">TIMING · DATED</span>',
+      buyer:'COO identified and verified<span class="eng">CLIENT MAP</span>',why:'Leads supplier and launch readiness for the new facility<span class="eng">COMPANY INTEL</span>',hook:'The site launch has a leadership gap before production ramps',
+      grounded:'GROUNDED IN 5 FACTS',audit:'<b>AUDITED ✓</b>',draft:'A new plant creates a narrow window where supplier readiness, staffing, and launch ownership all collide. With the Plant Manager seat still open, that pressure likely lands across your team…'}
+  };
+  var order=['aldervane','verrida','kestrelbrook'], cur='aldervane', card=document.getElementById('ccard'), btns=[].slice.call(document.querySelectorAll('.un')), bar=document.getElementById('rotbar'), timer=null, visible=false, hold=false;
+  var F={}; [].slice.call(card.querySelectorAll('[data-g]')).forEach(function(el){ F[el.dataset.g]=el; });
+  function render(k){
+    if(k===cur) return; cur=k; var p=P[k];
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.p===k ? 'true':'false'); });
+    card.classList.add('swap');
+    setTimeout(function(){ for(var f in F){ if(p[f]!=null) F[f].innerHTML=p[f]; } card.classList.remove('swap'); }, motion?220:0);
+  }
+  function stop(){ clearTimeout(timer); timer=null; bar.classList.remove('run'); }
+  function start(){
+    stop(); if(!motion||paused()||!visible||hold) return;
+    void bar.offsetWidth; bar.classList.add('run');
+    timer=setTimeout(function(){ render(order[(order.indexOf(cur)+1)%order.length]); start(); },7000);
+  }
+  btns.forEach(function(b){ b.addEventListener('click',function(){ render(b.dataset.p); hold=true; stop(); }); });
+  var app=document.getElementById('app');
+  app.addEventListener('mouseenter',function(){ stop(); }); app.addEventListener('mouseleave',function(){ start(); });
+  app.addEventListener('focusin',function(){ stop(); });
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ visible=es[0].isIntersecting; visible?start():stop(); },{threshold:.45}).observe(app); }
+
+  /* ---------- pause motion ---------- */
+  var pb=document.getElementById('pauseBtn');
+  function syncP(){ var on=paused(); pb.setAttribute('aria-pressed',on); pb.textContent=on?'Play motion':'Pause motion'; }
+  pb.addEventListener('click',function(){ d.classList.toggle('paused'); try{ localStorage.setItem('ollin-paused',paused()?'1':'0'); }catch(e){} syncP(); paused()?stop():start(); document.dispatchEvent(new Event('ollin:pause')); });
+  syncP();
+
+  /* ---------- mobile menu closes on pick ---------- */
+  var menu=document.querySelector('.menu');
+  [].slice.call(menu.querySelectorAll('a')).forEach(function(a){ a.addEventListener('click',function(){ menu.removeAttribute('open'); }); });
+
+  /* ---------- contact pill: one hop to /api/contact, then celebrate ---------- */
+  var form=document.getElementById('csForm'), email=document.getElementById('email'), msg=document.getElementById('csMsg'), hp=document.getElementById('website'),
+      pill=document.getElementById('csPill'), btn=document.getElementById('csSend'), tx=btn.querySelector('.cs-tx'), sent=false;
+  var EMAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function shake(){ pill.classList.add('bad'); pill.classList.remove('shake'); void pill.offsetWidth; if(motion) pill.classList.add('shake'); email.setAttribute('aria-invalid','true'); email.focus(); }
+  function burst(){
+    if(!motion) return;
+    var r=btn.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2, N=14;
+    for(var i=0;i<N;i++){
+      var p=document.createElement('i'); p.className='cs-particle'+(i%3===2?' ink':''); p.style.left=cx+'px'; p.style.top=cy+'px'; document.body.appendChild(p);
+      var ang=(Math.PI*2)*(i/N)+Math.random()*.5, dist=60+Math.random()*70, x=Math.cos(ang)*dist, y=Math.sin(ang)*dist-30;
+      (function(el,x,y){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ el.style.transform='translate('+x+'px,'+y+'px) scale(.2)'; el.style.opacity='0'; }); }); setTimeout(function(){ el.remove(); },1100); })(p,x,y);
+    }
+  }
+  function celebrate(addr){
+    sent=true; btn.disabled=true; btn.classList.add('is-sent'); tx.textContent='Received'; email.readOnly=true;
+    msg.className='msg ok'; msg.innerHTML='Received. A person replies within one business day at <b></b>.'; msg.querySelector('b').textContent=addr;
+    burst();
+  }
+  function fail(){
+    btn.disabled=false; tx.textContent='Let\u2019s talk →';
+    msg.className='msg err'; msg.innerHTML='Couldn\u2019t send. Email <a href="mailto:marcos@ollinos.com">marcos@ollinos.com</a> directly and a person will reply.';
+  }
+  email.addEventListener('input',function(){ pill.classList.remove('bad'); email.removeAttribute('aria-invalid'); if(msg.classList.contains('err')){ msg.textContent=''; msg.className='msg'; } });
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault(); if(sent) return;
+    var v=email.value.trim();
+    if(!EMAIL.test(v)){ msg.className='msg err'; msg.textContent='Add a work email so a person can reply.'; shake(); return; }
+    btn.disabled=true; tx.textContent='Sending…'; msg.className='msg'; msg.textContent='';
+    fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:v,source:'ollin',website:hp.value||''})})
+      .then(function(r){ if(!r.ok) throw 0; celebrate(v); })
+      .catch(fail);
+  });
+})();
+</script>
 </body>
 </html>

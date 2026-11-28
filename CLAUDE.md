@@ -1,57 +1,88 @@
-# ŌLLIN OS — site handover
+# ŌLLIN site — handover
 
-Single-page site. Working file: `index.html` — the fixed ŌLLIN OS page, kept in step with `main` of `marcoscuellar/OLLINOS` (same page, same rules). `api/contact.js` is the one serverless function: the signup pill POSTs to it and it emails marcos@ollinos.com through Resend. It needs `RESEND_API_KEY` set on this Vercel project; without it the pill falls back to showing the address.
+Five static pages on Vercel, one serverless function. Working files:
+`index.html` (home, the dark page), `client-mapping.html`, `campaigns.html`,
+`redeploy.html`, `how-we-work.html`. `api/contact.js` is the only function:
+the home-page pill POSTs `{email, source, website}` to it and it emails
+marcos@ollinos.com through Resend, then sends the visitor a plain-text
+auto-reply. It needs `RESEND_API_KEY` (and `CONTACT_FROM`) on the Vercel
+project; without them the pill falls back to showing the address.
 
-## Hard rules (from the OLLINOS repo — do not violate)
-- Sample data uses only the approved fictional roster: Verrida Health, Kestrelbrook Devices, Marrowfield Platforms, Aldervane Freight; Dana Rivera, Marcus Vale, Priya Anand, Leo Fontaine, Nadia Cole, Omar Reyes, Sofia Marin, Grace Kim. Sample emails use `.example`. `scripts/check-sample-data.sh` must PASS before a deploy.
-- ŌLLIN always carries the macron. No hype language. No letter-scramble animation. The stamp reads VERIFIED.
+## Hard rules (do not violate)
+- Sample data uses only the approved fictional roster: Verrida Health,
+  Kestrelbrook Devices, Marrowfield Platforms, Aldervane Freight; Dana Rivera,
+  Marcus Vale, Priya Anand, Leo Fontaine, Nadia Cole, Omar Reyes, Sofia Marin,
+  Grace Kim. Sample emails use `.example`. `scripts/check-sample-data.sh`
+  must PASS before a deploy.
+- ŌLLIN always carries the macron. No hype language. No letter-scramble
+  animation. The stamp reads VERIFIED.
+- **No engine names, numbers or internals on the site.** No "Engine", no
+  E0–E8, no "orchestrator", no step order, no thresholds (percent scores,
+  4/4, 9/9, word counts, "four checks"). Show outcomes, not method: Timing ·
+  Signals · Verified · Open roles · Account brief · First contact · Who else
+  matters · Drafts. Numbers that are results ("2 signals VERIFIED") are fine.
+- Copy that is fixed: hero "Earn the conversation." / "We find the signal.
+  You build the relationship."; the button is "Let's talk" everywhere (never
+  "Bring an account" or "Talk to us"); "Client mapping" (never "Mushroom");
+  "Nothing sends without your yes" (never "never sends on its own").
+- Stats are the two sourced ones only: Gartner 73% (June 2025, 632 buyers)
+  and Salesforce State of Sales 2026 40% (4,050 sales professionals), each
+  with its source link. No prices anywhere. No made-up time savings.
+- Photos are the colour photos in `assets/` (cafe, walk, team, handshake,
+  founder…). No black-and-white concept imagery.
 
-## Direction
-White-led, true black (#000000) + Signal Yellow (#FFE14D) identity (decided Nov 7, 2026; no graphite #181A1E). The brand source of truth is the Signal Pulse brand book in the ŌLLIN OS / GO project. The site should feel like an intelligent operating system doing real work, not a generic AI/SaaS landing page. Motion explains the product; it is never decoration.
+## Look
+- **Dark leads.** Page background `#000000`, panels near-black (`--card
+  #0B0B0B`, `--raised #1A1A1A`), white type; `.night` panels are the white
+  accent cards. One theme: the `html.inv` token set in `index.html`. There is
+  no light/dark toggle; keep the Pause motion button.
+- **Yellow (#FFE14D) is the signal only:** the ✓ marks, the hero highlight
+  block, VERIFIED stamps, the progress line, and the one "Let's talk" button.
+  Never a background wash, never body text, never a second button.
+- **One yellow button visible at a time.** The top-bar "Let's talk" hides
+  while the closing `#contact` section is on screen (its pill button is the
+  twin). The hero has no button: headline + one line only.
+- Fonts: Archivo (display, variable width/weight), Inter (body), IBM Plex
+  Mono (labels, terminal). No Poppins.
+- Linear-style restraint: inset rounded panels, hairlines, no glow, no
+  parallax, no floating blobs, no neon gradients.
 
-Core motion philosophy: **Data appears → gets checked → becomes useful → person decides.** Every animation should reinforce that progression.
+## Home page sections, in order
+`#top` hero · `#one` ŌLLIN OS finds it / ŌLLIN GO runs it (the signal travels
+into the queue) · `#run` live run (terminal) · `#how` the checks ·
+`#why` the difference · `#mapping` client mapping (tap a person) · `#go`
+ŌLLIN GO card (three accounts, auto-rotating, clickable: keep, it proves the
+output is not a template) · `#redeploy` · the "You decide" photo row ·
+`#proof` stats + Bullhorn quote · `#rules` · `#contact`.
+The founder section lives on `/how-we-work`, not on the home page.
 
-## Motion already in place
-- Hero entrance sequencing
-- Animated verification flow inside the hero intelligence card
-- Hero headline emphasis (the yellow underline device on "now.")
-- Scroll-triggered section reveals
-- Four-check verification progression
-- Haystack → signal/needle treatment
-- Animated Mushroom org-chart expansion
-- ŌLLIN GO interactive/demo behavior
-- Animated stat counters
-- Subtle button/card interactions
-- Scroll progress bar
-- `prefers-reduced-motion` support (all content stays visible)
-- Motion.dev pinned (`motion@13.2.0`), never `latest`
+## The live run (`#run`)
+Copy left, terminal right. The terminal types `$ run "Aldervane Freight"`,
+then one row per outcome label slides in with a spinner that flips to ✓ and
+reveals a one-line result, then `→ ŌLLIN GO · Card ready. Waiting for your
+yes.`, then `✓ Checked at every step · Nothing sent.` Progress line + "Run it
+again". The facts are the same Aldervane sample as the GO card and the client
+map, so the page tells one story. Reduced motion, a browser without
+IntersectionObserver, or Pause motion shows the finished state. Keep the
+labels as outcomes; never add engine rows.
 
-## Trigger rule (do not regress)
-Animations originally fired too early. Triggers were moved so a section enters the visitor's visible reading area **before** it animates. The visitor should see the section, understand it, then see it animate. Do not move `inView` margins/amounts back upward unless intentionally testing.
-
-## ŌLLIN GO section
-Headline: **ŌLLIN OS finds it. ŌLLIN GO runs it.**
-
-"Up Next" shows three separate company scenarios (not three contacts at one company):
-1. Aldervane Freight — Omar Reyes, VP, Operations
-2. Verrida Health — Sofia Marin, VP, Talent Acquisition
-3. Kestrelbrook Devices — Dana Rivera, Director, Supply Chain
-
-Selecting a company swaps the white intelligence card: contact, company, signal, timing/money event, buyer context, secondary signal, why this person, hook, outreach draft. Profiles auto-rotate once the GO section is visible and are also clickable. **Keep this behavior** — it proves ŌLLIN is not producing a canned template.
-
-## Fixed bugs — do not reintroduce
-- "A person hits Let's go. Always." had `<i>` inheriting the yellow circular check-icon style. Only real list icons get the yellow circle. Never add broad `.elist li i` styling that hits inline italic text.
-
-## Proof / statistics section
-"Same hustle. / No wasted swings." is a strong yellow horizontal banner/line, not gray text with a small accent.
+## Motion
+- Vanilla JS + IntersectionObserver; no Motion.dev dependency on the home
+  page. `html.m` is added when motion is allowed; `.paused` by the button.
+- Trigger rule: a section enters the reading area **before** it animates
+  (`rootMargin: 0 0 -22%` for panels, `-34%` for items). Do not move these
+  back up.
+- Everything is visible without JS and under `prefers-reduced-motion`.
 
 ## Bullhorn testimonial (exact)
 > "The AI is smart on this one, and the data it finds—and how it validates itself—this is one of a kind."
 > — Sr. Executive at Bullhorn
 
-Do not add "name withheld", competitor language, or "anonymous executive" language. Identified by seniority + company only.
+No "name withheld", competitor language, or "anonymous executive". Seniority
++ company only.
 
-## Creative guardrails
-Keep: white leads, true black #000000, Signal Yellow, Archivo / Inter / IBM Plex Mono, restrained product-motion aesthetic, evidence/verification language, human-control positioning, premium slightly-industrial feel.
-
-Avoid: floating AI blobs, glowing orbs, parallax everywhere, excessive bounce, neon gradients, generic "AI circuitry", motion on every element, anything that reads as another AI sales-tool template.
+## Fixed bugs — do not reintroduce
+- Only real list icons get the yellow circle; never add broad `.elist li i`
+  styling that hits inline italic text.
+- A `.go` grid class exists for the GO section; terminal rows use
+  `.rl.handoff`, not `.go`.
