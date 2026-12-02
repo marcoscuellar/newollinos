@@ -342,6 +342,9 @@ footer{background:var(--black);border-top:1px solid var(--d-line);padding:28px 0
 @media(max-width:360px){.nav-sign{display:none}.hero .lede{font-size:18px}}
 section[id]{scroll-margin-top:80px}
 /* v3: review fixes */
+/* Nav "Let's talk" stays out of the way while the hero (which has its own) is on screen, then slides in. */
+html.navjs .bar .nav-cta{opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+html.navjs .bar.past .nav-cta{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease,visibility 0s}
 .camp{margin-top:56px;padding:34px 38px;border-radius:var(--r-card);background:var(--surface);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:center}
 .camp h3{margin-top:12px;font-size:clamp(28px,3vw,40px);letter-spacing:-.035em}
 .camp p{font-size:16px;line-height:1.55;color:var(--ink-muted);max-width:58ch}
@@ -414,6 +417,7 @@ section[id]{scroll-margin-top:80px}
   </defs>
 </svg>
 
+<script>document.documentElement.classList.add('navjs');</script>
 <header class="bar" id="bar">
   <div class="wrap bar-inner">
     <a class="logo" href="#top" aria-label="ŌLLIN home"><svg viewBox="48 50 520 170" aria-hidden="true"><use href="#pulse" fill="#FFE14D"/><use href="#word" fill="#FFFFFF"/></svg></a>
@@ -423,7 +427,7 @@ section[id]{scroll-margin-top:80px}
       <a class="nl nav-hide" href="#ely">ELY</a>
       <a class="nl nav-hide" href="#go">ŌLLIN GO</a>
       <a class="nav-sign" href="https://go.ollinos.com">Sign in</a>
-      <a class="btn" href="#talk">Let’s talk</a>
+      <a class="btn nav-cta" href="#talk">Let’s talk</a>
     </nav>
   </div>
 </header>
@@ -437,7 +441,7 @@ section[id]{scroll-margin-top:80px}
         <p class="eyebrow hi">For staffing &amp; recruiting teams</p>
         <h1 class="hi">Earn the conversation<span class="y">.</span></h1>
         <p class="lede hi">We find the signal. You build the relationship.</p>
-        <div class="hero-actions hi"><a class="btn" href="#run">Watch it work →</a><a class="link" href="#talk">Let’s talk</a></div>
+        <div class="hero-actions hi"><a class="btn" href="#talk">Let’s talk →</a></div>
         <p class="under hi">SALES INTELLIGENCE. HUMAN JUDGMENT.</p>
       </div>
 
@@ -1002,6 +1006,16 @@ section[id]{scroll-margin-top:80px}
     });
   });
   show(0);
+})();
+</script>
+
+<script>
+/* Show the nav "Let's talk" only once the hero has scrolled away. */
+(function(){
+  var bar=document.getElementById('bar'), hero=document.getElementById('top');
+  if(!bar||!hero) return;
+  function set(){ bar.classList.toggle('past', hero.getBoundingClientRect().bottom < bar.offsetHeight + 8); }
+  window.addEventListener('scroll', set, {passive:true}); window.addEventListener('resize', set); set();
 })();
 </script>
 <script type="module">
