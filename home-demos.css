@@ -1,0 +1,97 @@
+/* Home page demos. Built from the site's own parts (panel, demo, app-card, steps, fact, trust);
+   only what those parts don't already cover lives here. Tokens: --night, --yellow, --muted. */
+
+/* ---------- shared ---------- */
+.hm-mark{background:linear-gradient(transparent 64%,var(--yellow) 64%)}
+.hm-dim{color:#8b929d}
+.hm-xdot,.hm-flag{display:inline-block;width:9px;height:9px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.hm-xdot{border:1.5px solid #8b929d}
+.hm-flag{border:1.5px dashed var(--yellow)}
+.fact.hm-blk>span{color:#9ba1ab}
+.fact s{text-decoration-color:#8b929d;text-decoration-thickness:1.5px}
+.app-card .fact>span b{font-weight:600;color:#fff}
+
+/* ---------- 01 Watch it work ---------- */
+.hm-run .app-card{min-height:430px;display:flex;flex-direction:column}
+.hm-steps{margin-top:14px}
+.hm-steps .fact{line-height:1.5}
+.hm-steps .fact .signal-dot{transition:background-color .3s ease}
+.hm-steps .fact.wait .signal-dot{background:#45494f}
+.hm-steps .fact.wait>span{color:#8b929d}
+.hm-done{margin-top:auto;padding-top:18px;color:var(--yellow)}
+.hm-done.off{visibility:hidden}
+.hm-replay{margin-left:auto;background:none;border:0;padding:12px 0;font:600 13px Inter,sans-serif;color:var(--night);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+.hm-run .demo-foot .approval{margin-left:20px}
+
+/* ---------- 02 The difference ---------- */
+.hm-compare{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:32px 40px 32px 48px}
+.hm-them h3{font-size:35px;margin:24px 0 18px}
+.hm-them ul{list-style:none;margin:0;padding:0}
+.hm-them li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid #eceef1;font-size:15px;color:var(--muted)}
+.hm-them li:last-child{border:0}
+.hm-x{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:10px;background:#f3f4f5;color:#8b929d}
+.hm-x svg{width:18px;height:18px}
+.hm-us{min-height:0}
+.hm-us h4{margin-top:24px}
+
+/* ---------- 04 Client mapping ---------- */
+.hm-detail{margin-top:28px;padding:18px 20px;border-radius:14px;background:#f3f4f5}
+.hm-detail h4{font:600 22px Archivo,sans-serif;letter-spacing:-.03em;margin:8px 0 4px}
+.hm-detail p{font-size:14px;color:var(--muted)}
+.hm-legend{display:flex;gap:20px;flex-wrap:wrap;margin:18px 0 28px;font:12px 'IBM Plex Mono',monospace;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.hm-legend span{display:flex;align-items:center;gap:8px}
+.hm-legend i{display:block;width:22px;border-top:2px solid var(--night)}
+.hm-legend i.d{border-top-style:dashed}
+.hm-tree-card{min-height:0}
+.hm-tree{display:flex;flex-direction:column;align-items:center;margin-top:26px}
+.hm-lvl{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hm-con{display:block;width:2px;height:18px;background:#8b929d}
+.hm-con.dash{background:repeating-linear-gradient(to bottom,#8b929d 0 4px,transparent 4px 8px)}
+.hm-node{position:relative;display:grid;gap:2px;min-width:186px;text-align:left;padding:11px 14px;border-radius:12px;border:1px solid #ffffff26;background:#16181b;color:#fff;font:inherit;cursor:pointer;transition:border-color .25s ease,background-color .25s ease}
+.hm-node:hover{border-color:#ffffff66}
+.hm-node.hot{border-color:var(--yellow)}
+.hm-node.inf,.hm-node.blk{border-style:dashed}
+.hm-node.blk{opacity:.8}
+.hm-node[aria-pressed=true]{background:#24262a;outline:2px solid var(--yellow);outline-offset:2px}
+.hm-nm{font-weight:600;font-size:13.5px}
+.hm-tt{font-size:12px;color:#b8bec7}
+.hm-r{display:flex;align-items:center;gap:7px;margin-top:6px;font:12px 'IBM Plex Mono',monospace;letter-spacing:.04em;color:#8b929d;text-transform:uppercase}
+.hm-r b{font-weight:500;color:#fff}
+.hm-r .signal-dot{width:7px;height:7px}
+.hm-found{position:absolute;top:-10px;right:10px;padding:2px 8px;border-radius:100px;background:var(--yellow);color:var(--night);font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.12em}
+
+/* ---------- 05 Redeploy ---------- */
+.hm-field{margin-top:28px;display:grid;gap:8px;font-size:13px;color:var(--muted)}
+.hm-field select{width:100%;padding:13px 12px;border:1px solid #e3e6ea;border-radius:9px;background:#f3f4f5;color:var(--night);font-size:15px}
+.hm-go{margin-top:14px;min-height:48px;justify-content:center;font-size:15px;width:100%}
+.hm-red-link,.hm-go-link{display:inline-block;margin:28px 0 0}
+.hm-red .app-card .fact>span{line-height:1.5}
+
+/* ---------- 06 Campaigns ---------- */
+.hm-gocard .steps button span small{display:block;font-size:12px;color:#8b929d}
+.hm-gocard .steps button[aria-selected=true] span small{color:#b8bec7}
+.hm-badge{font:500 11px 'IBM Plex Mono',monospace;font-style:normal;letter-spacing:.08em;padding:3px 7px;border-radius:5px;border:1px solid currentColor;opacity:.75}
+.hm-badge.approved{opacity:1;background:var(--yellow);border-color:var(--yellow);color:var(--night)}
+.hm-gocard .app-card{min-height:0}
+.hm-gocard .fact.dim>span{color:#9ba1ab}
+.hm-grounded{display:block;margin-bottom:6px;font:12px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:var(--yellow)}
+.hm-approve{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px}
+.hm-approve .cta{min-height:44px;font-size:14px}
+.hm-approve .cta[aria-pressed=true]{background:#fff}
+.hm-approve .held{margin:0}
+
+/* ---------- 07 You make the call: a blocked signal ---------- */
+.hm-blocked{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:20px;padding-top:44px;border-top:1px solid #eceef1}
+.hm-blocked-copy h3{font-size:30px;margin:20px 0 0}
+.hm-blocked .app-card{min-height:0}
+
+/* the selected person also shows under the map on small screens, next to where you tapped */
+.hm-detail-sm{display:none;background:#16181b;margin-top:22px}
+.hm-detail-sm h4{color:#fff}.hm-detail-sm p{color:#b8bec7}.hm-detail-sm .eyebrow{color:#8b929d}
+.hm-blocked .held{font-size:12px;margin-top:22px;color:#b8bec7}
+.hm-blocked .app-card .sub{margin-top:0}
+
+/* ---------- smaller screens ---------- */
+@media(max-width:1000px){.hm-map .demo-intro .hm-detail{display:none}.hm-detail-sm{display:block}.hm-map .demo-grid,.hm-compare,.hm-blocked{grid-template-columns:1fr;gap:32px}.hm-compare{padding:30px}}
+@media(max-width:600px){.hm-gocard .fact,.hm-blocked .fact,.hm-red .fact{flex-wrap:wrap;row-gap:4px}.hm-gocard .fact small,.hm-blocked .fact small,.hm-red .fact small{order:3;width:100%;margin-left:19px}.hm-gocard .fact>span,.hm-blocked .fact>span,.hm-red .fact>span{flex:1 1 0;min-width:0}.hm-compare{padding:24px 20px}.hm-them h3{font-size:30px}.hm-node{min-width:0;width:100%}.hm-lvl{width:100%;flex-direction:column;align-items:stretch}.hm-run .demo-foot .approval{margin-left:0}.hm-replay{margin-left:0}.hm-blocked-copy h3{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.hm-node,.hm-steps .fact .signal-dot{transition:none}}
